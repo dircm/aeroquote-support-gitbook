@@ -14,6 +14,8 @@ Flights are confirmed flying — charter, repositioning, maintenance, training, 
 
 This module used to be called Bookings. The name is now Flights so the same list can hold other types of flying alongside charter. See [October 2026](../../whats-new/october-2026.md).
 
+Selling individual seats on recurring routes instead of whole-aircraft charters? See the [Scheduled Flights guides](../scheduled-flights/README.md) — every published departure is backed by a booking, so everything here still applies.
+
 ***
 
 ## Accessing Flights
