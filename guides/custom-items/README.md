@@ -14,3 +14,4 @@ Custom items include:
 * Custom Sector Durations - automatically override a calculated flight duration for a given sector
 * [Custom Airport Movement Charges](custom-airport-movement-charges.md) (formerly Custom Landing Charges) - set your own landing, departure, parking and passenger charges at an airport, for one aircraft or all aircraft
 * [Custom Routes & Route Library](custom-routes-and-route-library.md) — save scenic and multi-waypoint routes for reuse on enquiries and quotes
+* [Custom Trips (BETA)](custom-trips.md) — save a Trip Builder itinerary (Preview features) and create a quote from it later
