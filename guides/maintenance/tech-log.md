@@ -1,7 +1,7 @@
 ---
 description: >-
-  Tech log pages, fuel and oil uplifts, and acceptances from the Crew app,
-  and how to record a release on the web.
+  Tech log pages, uplifts and acceptances from the Crew app, and how to
+  record a release on the web.
 ---
 
 # Tech Log
@@ -28,7 +28,7 @@ Each row is a sector:
 | **Block off / on** | Block times |
 | **Block / flight** | Block time and flight time, or the meter start and end when a reading covers the sector |
 | **Ldg / cyc** | Landings and cycles |
-| **Uplifts** | Fuel or oil from the Crew app, with grade, quantity, position and docket number when crew entered them |
+| **Uplifts** | What crew entered under **Add uplift**: **Fluid** (fuel, oil, hydraulic or other), **Quantity**, **Unit** (L, USG, IG, kg, lb or qt), and **Grade**, **Position**, **Supplier** and **Docket no.** when they filled those in |
 | **Remarks** | Remarks from the tech log page |
 | **Acceptance** | Who accepted the aircraft, and whether that acceptance is **to review** or already reviewed |
 
@@ -60,7 +60,7 @@ With one aircraft selected, the overview also shows a release banner for that ai
 
 ## Record a release
 
-**Record release** needs **Maintenance - Sign Off**. It is done on the web.
+**Record release** on the web needs **Maintenance - Sign Off**. Crew can also open **Record release** from the tech log in the Crew app. See [Maintenance in the Crew app](../mobile-app/maintenance.md#tech-log).
 
 1. Open **Maintenance → Tech Log** for the aircraft
 2. Click **Record release**
@@ -75,4 +75,4 @@ The release is a signed record of what was entered in AeroQuote. It does not rep
 
 ***
 
-See also [Hours and the log book](hours-and-log-book.md), [Defects and MEL / CDL](defects-and-mel.md) and [Signing off](sign-off.md).
+See also [Hours and the log book](hours-and-log-book.md), [Defects and MEL / CDL](defects-and-mel.md), [Signing off](sign-off.md) and [Maintenance in the Crew app](../mobile-app/maintenance.md).

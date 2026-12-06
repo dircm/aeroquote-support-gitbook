@@ -88,7 +88,7 @@ These features are switched on per operator by AeroQuote, rather than from a pai
 - **Aircraft Maintenance** keeps running totals (TTIS, landings and engine cycles) and dated baselines. Once AeroQuote has enabled it for your account, an **Aircraft Maintenance** card (labelled **Free**) appears here so you can disable or re-enable it. See [Maintenance Limits](../aircraft/maintenance-limits.md).
 - **Maintenance Tracker** is switched on per operator by AeroQuote, and it is off until then. There is no self-serve toggle for it on this page. It is separate from **Aircraft Maintenance**. Contact [support@aeroquote.com](mailto:support@aeroquote.com) to switch it on. When it is on, the **Maintenance** menu covers the run out report, defects, the tech log, hours and the log book, schedule templates and record history. See [Maintenance (MRO)](../maintenance/README.md).
 
-Operators without these features do not see the maintenance screens in the web app. In the Crew app they still see the profile avatar and the **Aircraft** tab, but not Due Items, Maintenance totals or TTIS pills.
+Operators without these features do not see the maintenance screens in the web app. In the Crew app, **TTIS**, **landings** and **cycles** pills come from Aircraft Maintenance. They still show when that feature is on and the tracker is off, including **No maintenance baseline set** when there is no baseline. The tracker adds **Due Items** and, with both features on, **Maintenance totals**. With both off, the aircraft card has no maintenance content. The profile avatar and the **Aircraft** tab stay available. See [Maintenance in the Crew app](../mobile-app/maintenance.md).
 
 ---
 

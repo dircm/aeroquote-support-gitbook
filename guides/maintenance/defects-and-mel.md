@@ -8,7 +8,7 @@ description: >-
 
 **Maintenance → Defects** is the defect list for one aircraft. **Maintenance → MEL / CDL** is the library those deferrals use.
 
-Crew usually raise a **PIREP** from the Crew app. Maintenance raises a **MAREP** on the web, or enters a PIREP on behalf of crew. Defer, rectify and close are signed with your password, on the web.
+Crew report a defect in the Crew app with **Report defect**. The app does not call that a PIREP. On the web, that report is stored as a **PIREP**. Maintenance raises a **MAREP** on the web, or enters a PIREP on behalf of crew. Defer, rectify and close are signed with your password, on the web. See [Report defect](../mobile-app/maintenance.md#report-defect).
 
 ***
 
@@ -86,4 +86,4 @@ When you defer against a library item, the defect shows the category, the calcul
 
 ***
 
-See also [Tech Log](tech-log.md), [Signing off](sign-off.md) and [Record history](record-history.md).
+See also [Tech Log](tech-log.md), [Signing off](sign-off.md), [Record history](record-history.md) and [Maintenance in the Crew app](../mobile-app/maintenance.md).

@@ -153,6 +153,7 @@
   * [Bookings & Flights](guides/mobile-app/bookings-and-flights.md)
   * [Passenger Check-In](guides/mobile-app/passenger-check-in.md)
   * [Flight Status](guides/mobile-app/flight-status.md)
+  * [Maintenance in the Crew app](guides/mobile-app/maintenance.md)
   * [Offline Mode & Data Sync](guides/mobile-app/offline-and-sync.md)
   * [Push Notifications](guides/mobile-app/push-notifications.md)
   * [Calendar Sync](guides/mobile-app/calendar-sync.md)

@@ -14,7 +14,7 @@ The Maintenance Tracker is switched on per operator by AeroQuote, and it is off 
 **Aircraft Maintenance** (the running totals) should also be on. If it is off, the overview shows: *Aircraft hours capture is off for this operator, so flight hours, cycles and landings will not roll into the run out report.*
 {% endhint %}
 
-When the tracker is off, the **Maintenance** menu is hidden. In the AeroQuote Crew app, people still see the profile avatar and the **Aircraft** tab. They do not see **Due Items**, **Maintenance totals** or TTIS pills.
+When the tracker is off, the **Maintenance** menu is hidden on the web. In the Crew app, **Due Items** and **Maintenance totals** stay hidden. **TTIS**, **landings** and **cycles** pills come from Aircraft Maintenance, so they still show when that feature is on, including **No maintenance baseline set** when there is no baseline. With both features off, the aircraft card has no maintenance content. The profile avatar and the **Aircraft** tab stay available.
 
 ***
 
@@ -80,13 +80,13 @@ A sign-off in AeroQuote records who told AeroQuote the work was done. It is not 
 
 ## In the Crew app
 
-Crew see the aircraft on their **Fleet list** (aircraft on bookings where they are rostered).
+Two switches are separate. Aircraft Maintenance shows the **TTIS**, **landings** and **cycles** pills. The Maintenance Tracker adds **Due Items** (a coloured dot and a count), **Report defect** and the tech log. **Maintenance totals** needs both switches on.
 
-When the tracker is on, an aircraft card can show TTIS, landings and cycles, a **Due Items** button (green **OK**, amber **Due soon**, red **Overdue**) and **Maintenance totals**.
+Crew who do not have aircraft edit, **Maintenance - View**, **Maintenance - View Records** or **Maintenance - Manage** see the aircraft they have been assigned. Everyone else sees the operator's whole fleet.
 
-**Due Items** lists the aircraft's active items. Sign-off and void are done on the web. **Maintenance totals** can update a dated baseline when the person has **Aircraft - Maintenance Totals** or **Maintenance - Manage**. That update needs a connection. It is not queued offline.
+Sign-off, void, confirming hours, and defer, rectify and close stay on the web. A sign-off is not a certificate of release to service.
 
-Recording **On Block** on a live booking leg counts towards the aircraft totals (when a baseline is set) and marks those hours as confirmed. There is no **Confirm hours** screen in the Crew app.
+See [Maintenance in the Crew app](../mobile-app/maintenance.md).
 
 ***
 

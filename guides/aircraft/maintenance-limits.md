@@ -104,7 +104,7 @@ What happens when you save:
 
 If somebody else changed the totals while you had the form open (for example a flight was confirmed), AeroQuote will not save. It shows **The aircraft totals changed. Review the current values and try again.**
 
-You can also update a baseline from the Crew app: on an aircraft in your Fleet list, tap **Maintenance totals**, then **Update**. Choose **Decimal hours** or **hh:mm**, enter **Landings**, **Engine cycles**, **As at** and a **Reason**, then **Review** and **Confirm**. If you are offline, the app shows **Connect to the internet to update totals.** Nothing is queued offline. On success it shows **Maintenance totals updated.** If the totals changed, it shows **Totals changed since you opened this**.
+You can also update a baseline from the Crew app. **Maintenance totals** is on the aircraft card only when both Aircraft Maintenance and the Maintenance Tracker are on. Tap **Maintenance totals**, then **Update**. Choose **Decimal hours** (the default) or **hh:mm**, enter **Landings**, **Engine cycles**, **As at** and a **Reason**, then **Review** and **Confirm**. **hh:mm** is rounded to the nearest tenth, and the review step shows the value that will be saved. The update needs a connection. If you are offline, the app shows **Connect to the internet to update totals.** Nothing is queued offline. On success it shows **Maintenance totals updated.** If the same figures were already saved, it shows **These totals were already saved.** If the totals changed, it shows **Totals changed since you opened this**. Without **Aircraft - Maintenance Totals** or **Maintenance - Manage**, it shows **You don't have permission to update maintenance totals**. See [Maintenance in the Crew app](../mobile-app/maintenance.md).
 
 ***
 
