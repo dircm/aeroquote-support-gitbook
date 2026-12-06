@@ -1,5 +1,6 @@
 ---
 description: Manage paid tour bookings — notifications, the day-of-flight manifest, the Flight Board, full refunds with slot release, and the Sales dashboard.
+modules: [tour_packages]
 ---
 
 # Bookings, Manifests & Refunds

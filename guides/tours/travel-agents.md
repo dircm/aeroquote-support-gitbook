@@ -1,5 +1,6 @@
 ---
 description: Let travel agents book tours on customers' behalf — agent logins on the tours storefront, snapshotted commission, and card vs invoice payment terms.
+modules: [tour_packages]
 ---
 
 # Travel Agents (Tours)

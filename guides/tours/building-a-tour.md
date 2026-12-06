@@ -1,5 +1,6 @@
 ---
 description: Create a tour product — details, scenic route, weight limits, add-ons, waiver, cancellation policy, photos, and the shareable deep link.
+modules: [tour_packages]
 ---
 
 # Building a Tour

@@ -1,5 +1,6 @@
 ---
 description: Connect Square or Westpac PayWay, set a card surcharge, configure operator-wide tax, and reconcile Square payouts against your tour bookings.
+modules: [tour_packages]
 ---
 
 # Payments, Tax & Payouts

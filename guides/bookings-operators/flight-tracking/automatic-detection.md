@@ -1,5 +1,6 @@
 ---
 description: How AeroQuote detects block off, departure, in-flight position, arrival, and saved tracks via FlightRadar24.
+modules_all: [bookings, flight_tracking]
 ---
 
 # Automatic Detection (FlightRadar24)

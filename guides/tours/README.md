@@ -1,5 +1,6 @@
 ---
 description: Sell scenic flights and tour experiences on a branded public storefront — tours, departure slots, online payment, manifests, and refunds.
+modules: [tour_packages]
 ---
 
 # 🚁 Tour Packages

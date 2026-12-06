@@ -1,5 +1,6 @@
 ---
 description: Sell seats on recurring routes through your own branded storefront — routes, fares, schedules, published departures, and day-of operations.
+modules: [scheduled_flights]
 ---
 
 # 🛫 Scheduled Flights

@@ -1,5 +1,6 @@
 ---
 description: Publish bookable departure times — the Departures hub, recurring schedules with auto-extend, manual bulk creation, and per-slot cancel, reopen, and delete.
+modules: [tour_packages]
 ---
 
 # Departures & Slots

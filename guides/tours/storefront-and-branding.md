@@ -1,5 +1,6 @@
 ---
 description: Choose a storefront layout, brand the tours storefront, reword the confirmation email, and walk the customer journey from browse to paid confirmation.
+modules: [tour_packages]
 ---
 
 # Storefront & Branding

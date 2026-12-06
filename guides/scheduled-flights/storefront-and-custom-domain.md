@@ -1,5 +1,6 @@
 ---
 description: Brand your public booking storefront, reword the confirmation email, serve it on your own domain, and run an end-to-end test booking.
+modules: [scheduled_flights]
 ---
 
 # Storefront & Custom Domain
