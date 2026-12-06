@@ -2,6 +2,7 @@
 description: >-
   Send booking confirmations and updates to customers, crew, and external
   operators.
+modules: [bookings]
 ---
 
 # 📧 Sending Confirmations

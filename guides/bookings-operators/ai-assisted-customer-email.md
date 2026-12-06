@@ -2,6 +2,7 @@
 description: >-
   Optionally draft customer booking notes with Grok when sending to the
   customer — same tones and snippets idea as quote email, notes only.
+modules: [bookings]
 ---
 
 # AI-assisted customer email (bookings)
