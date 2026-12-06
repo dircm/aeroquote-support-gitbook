@@ -62,7 +62,7 @@ If flight tracking doesn't detect a flight (e.g. remote airstrips, VFR flights w
 Crew-entered times take priority over tracking data. Once you confirm a time, FlightAware and Flightradar24 will not overwrite it. You can still edit it yourself on the same live booking leg.
 {% endhint %}
 
-Recording **On Block** counts towards the aircraft's maintenance totals (if the aircraft has a baseline) and marks the flight's hours as confirmed. The office does not need to confirm those hours again in Flight Logs. See [Confirmed and pending hours](../aircraft/maintenance-tracker.md#confirmed-and-pending-hours).
+Recording **On Block** counts towards the aircraft's maintenance totals (if the aircraft has a baseline) and marks the flight's hours as confirmed. The office does not need to confirm those hours again in Flight Logs. Hours that are not confirmed this way are confirmed on the web only. See [Hours and the log book](../maintenance/hours-and-log-book.md).
 
 Crew cannot edit older **Flight Log** entries (recorded flights that are not the live booking leg) in the app. Ask operations to correct those on the web with aircraft edit permission.
 

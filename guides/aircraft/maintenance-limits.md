@@ -8,7 +8,7 @@ description: >-
 
 Aircraft Maintenance keeps a running total of each aircraft's time in service (TTIS), landings and engine cycles, built from a dated baseline plus confirmed flights. It also supports simpler **Tracked items** on the aircraft **Maintenance** tab.
 
-The [Maintenance Tracker](maintenance-tracker.md) add-on builds on these totals with the **Run Out Report**, program items, sign-offs and **Due Items** in the Crew app.
+The [Maintenance Tracker](../maintenance/README.md) builds on these totals with the **Run Out Report**, defects, the tech log, sign-offs and **Due Items** in the Crew app.
 
 {% hint style="info" %}
 Aircraft Maintenance is enabled per operator by AeroQuote. Once it is on, an **Aircraft Maintenance** card (labelled **Free**) appears under **Settings → Modules**, so you can disable or re-enable it. Contact [support@aeroquote.com](mailto:support@aeroquote.com) if you do not see the card.
@@ -73,7 +73,7 @@ Do this once per aircraft, using the figures from the logbook or current mainten
 
 A baseline is the aircraft's absolute TTIS, landings and engine cycles **as at** a specific date and time. Every baseline records who entered it, when it was entered, the effective (as at) time and the reason.
 
-Confirmed flights after the baseline add TTIS from **Departure** to **Arrival** (held until both times exist). If you update a baseline or use **Adjust totals**, installed component snapshots are re-anchored so their times stay consistent with the new aircraft totals. See [Maintenance Tracker](maintenance-tracker.md#confirmed-and-pending-hours).
+Confirmed flights after the baseline add TTIS from **Departure** to **Arrival** (held until both times exist). If you update a baseline or use **Adjust totals**, installed component snapshots are re-anchored so their times stay consistent with the new aircraft totals. See [Hours and the log book](../maintenance/hours-and-log-book.md).
 
 * Flights whose on-block time is **before** the as-at time never change the totals. They are already included in the baseline figures.
 * Confirmed flights whose on-block time is **at or after** the as-at time are added on top.
@@ -85,7 +85,7 @@ Confirmed flights after the baseline add TTIS from **Departure** to **Arrival** 
 
 Use **Update baseline** whenever the AeroQuote totals need to be brought back into line with the logbook: after a maintenance release, an engine change, a missed flight, or a periodic reconciliation. You enter absolute values as at a date and time, not a difference.
 
-This needs the **Aircraft - Maintenance Totals** permission or aircraft edit permission. By default it is granted to the account administrator, manager, chief pilot and crew roles. An account administrator can change that at **Settings → Permissions**.
+This needs **Aircraft - Maintenance Totals** or **Maintenance - Manage**. **Maintenance Engineer** and **Maintenance Manager** include **Aircraft - Maintenance Totals**. An account administrator can change that at **Settings → Permissions**. Aircraft edit on its own does not open the due list, defects or record history.
 
 1. Open the aircraft's **Maintenance** tab and click **Update baseline**
 2. Set **As at** to the date and time the logbook figures apply. The time is in the operator's time zone, which is shown in the form
@@ -123,7 +123,7 @@ For reconciling against the logbook, prefer **Update baseline**. It records the 
 
 ## Tracked items
 
-The aircraft **Maintenance** tab also has a simpler list of **Tracked items** with progress bars. These are separate from [Run Out Report](maintenance-tracker.md) program items. They drive the fleet status view, the aircraft badges on booking screens, and daily email alerts.
+The aircraft **Maintenance** tab also has a simpler list of **Tracked items** with progress bars. These are separate from [Run Out Report](../maintenance/run-out-report.md) program items. They drive the fleet status view, the aircraft badges on booking screens, and daily email alerts.
 
 1. Click **+ Add item**. The form is titled **Add maintenance item**
 2. Enter the name, category, **Every** and **Unit** (flight hours, landings, engine cycles, calendar days or calendar months), last completed, **Warn at (% of interval used)** (default 90) and **Recurring**
@@ -134,7 +134,7 @@ Items turn amber at the warn-at percentage and red at 100%. **Sign off** records
 The pencil icon edits the item. The unit cannot be changed; archive and add a new item instead. **Archive item** removes it from the active list but keeps its sign-offs in the **Audit log**.
 
 {% hint style="info" %}
-Use the Run Out Report for the maintenance program when the [Maintenance Tracker](maintenance-tracker.md) is on (multiple limits, tolerance, forecasting, void and the full audit history; this is what crew see under **Due Items**). Use tracked items if you also want the fleet status tiles, booking-screen badges and email alerts for a particular check.
+Use the Run Out Report for the maintenance program when the [Maintenance Tracker](../maintenance/README.md) is on (multiple limits, tolerance, forecasting, void and the full audit history; this is what crew see under **Due Items**). Use tracked items if you also want the fleet status tiles, booking-screen badges and email alerts for a particular check.
 {% endhint %}
 
 ***
@@ -151,4 +151,4 @@ A daily check at 06:00 sends an email when a tracked item first passes its warni
 All maintenance indicators are advisory. A red item does not stop you assigning an aircraft; airworthiness decisions remain with the operator and maintenance personnel.
 {% endhint %}
 
-See also [Maintenance Tracker](maintenance-tracker.md) and [Flight Logs](../bookings-operators/flight-tracking/flight-logs.md) for confirming pending hours.
+See also [Maintenance (MRO)](../maintenance/README.md) and [Flight Logs](../bookings-operators/flight-tracking/flight-logs.md) for confirming pending hours.
