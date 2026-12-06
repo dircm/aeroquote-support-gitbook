@@ -1,6 +1,7 @@
 ---
 description: >-
   Add non-flight line items (catering, transport, fees) to a booking itinerary.
+modules: [bookings]
 ---
 
 # General Items

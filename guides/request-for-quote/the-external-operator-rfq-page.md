@@ -3,6 +3,7 @@ description: >-
   When External Operators receive an RFQ email and click the secure link, they
   enter a specialized response webpage designed for intuitive flight review and
   RFQ responses.
+modules: [rfq]
 ---
 
 # The External Operator RFQ page

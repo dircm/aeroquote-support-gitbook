@@ -1,3 +1,7 @@
+---
+modules: [bookings]
+---
+
 # Flight Status
 
 Record flight departures and arrivals from the mobile app — either by confirming automated flight tracking notifications or by manually entering times.

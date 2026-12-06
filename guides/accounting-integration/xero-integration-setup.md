@@ -3,6 +3,7 @@ description: >-
   This guide walks you through connecting Xero to AeroQuote and configuring
   optional invoice settings.
 icon: sack-dollar
+modules: [bookings]
 ---
 
 # Xero Integration Setup

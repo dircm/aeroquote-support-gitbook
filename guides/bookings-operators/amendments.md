@@ -1,5 +1,6 @@
 ---
 description: Track all changes made to a booking.
+modules: [bookings]
 ---
 
 # 📝 Amendments

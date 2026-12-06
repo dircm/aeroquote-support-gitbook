@@ -2,6 +2,7 @@
 description: >-
   Add and edit flights, how hours work, hours flown over the last 7, 30 and 90
   days, flights that are on a booking, deleting, and what each tracking badge means.
+modules_all: [bookings, flight_tracking]
 ---
 
 # Flight Logs

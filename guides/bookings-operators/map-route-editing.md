@@ -2,6 +2,7 @@
 description: >-
   Adjust an operational booking flight path on the map when the planned route
   needs waypoints beyond a straight line between airports.
+modules: [bookings]
 ---
 
 # Map-based route editing (Flights)

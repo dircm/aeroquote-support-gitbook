@@ -1,5 +1,6 @@
 ---
 description: Multi-leg booking tracking — leg sequencing, Ground Time, inferred milestones, and when bookings complete vs expire.
+modules_all: [bookings, flight_tracking]
 ---
 
 # Multi-leg Rotations

@@ -1,6 +1,7 @@
 ---
 description: >-
   Monitor crew duty hours, FTL compliance, and discretion reports.
+modules: [ftl]
 ---
 
 # FTL Dashboard & Compliance

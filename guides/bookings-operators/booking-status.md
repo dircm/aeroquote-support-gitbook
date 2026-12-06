@@ -1,5 +1,6 @@
 ---
 description: Track flight progress through status updates and automatic flight tracking.
+modules: [bookings]
 ---
 
 # 📊 Flight Status

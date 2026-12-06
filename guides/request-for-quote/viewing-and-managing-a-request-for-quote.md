@@ -2,6 +2,7 @@
 description: >-
   The Request for Quote (RFQ) management page allows you to send, track, and
   manage RFQs sent to external operators.
+modules: [rfq]
 ---
 
 # Viewing and Managing a Request For Quote

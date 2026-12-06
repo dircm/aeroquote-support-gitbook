@@ -1,3 +1,7 @@
+---
+modules: [bookings]
+---
+
 # Passenger Check-In
 
 The mobile app supports two ways to check in passengers and cargo: **manual toggle** and **QR code scanning**.

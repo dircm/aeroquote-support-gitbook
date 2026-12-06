@@ -1,3 +1,7 @@
+---
+modules: [bookings]
+---
+
 # Bookings & Flights
 
 <figure><img src="../../.gitbook/assets/bookings1.png" alt=""><figcaption></figcaption></figure>

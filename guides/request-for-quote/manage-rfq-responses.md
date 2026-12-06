@@ -2,6 +2,7 @@
 description: >-
   RFQ responses contain information from the External Operator but this also
   effect your Quote in multiple ways.
+modules: [rfq]
 ---
 
 # Manage RFQ Responses

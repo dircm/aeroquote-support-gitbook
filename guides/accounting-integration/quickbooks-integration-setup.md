@@ -3,6 +3,7 @@ description: >-
   This guide walks you through connecting QuickBooks Online to AeroQuote and
   configuring the required invoice settings.
 icon: sack-dollar
+modules: [bookings]
 ---
 
 # Quickbooks Integration Setup

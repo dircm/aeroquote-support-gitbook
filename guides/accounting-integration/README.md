@@ -3,6 +3,7 @@ description: >-
   AeroQuote integrates with leading accounting platforms to streamline your
   invoicing workflow. This guide will help you connect QuickBooks or Xero to
   generate invoices.
+modules: [bookings]
 ---
 
 # Accounting Integrationmak

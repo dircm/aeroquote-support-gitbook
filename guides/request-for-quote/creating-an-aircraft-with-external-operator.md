@@ -2,6 +2,7 @@
 description: >-
   RFQ workflows need aircraft linked to external operators. Use the dedicated
   aircraft guide for full steps.
+modules: [rfq]
 ---
 
 # Creating an Aircraft with External Operator
