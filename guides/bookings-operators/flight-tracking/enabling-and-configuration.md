@@ -1,5 +1,6 @@
 ---
 description: Turn on flight tracking, configure aircraft identifiers, and understand per-aircraft opt-out.
+modules_all: [bookings, flight_tracking]
 ---
 
 # Enabling & Configuration

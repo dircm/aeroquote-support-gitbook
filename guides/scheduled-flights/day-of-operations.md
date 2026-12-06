@@ -1,5 +1,6 @@
 ---
 description: Run your scheduled operation — the Flight Board, aircraft & crew assignment, manual bookings, reschedules, cancellations, refunds, manifests, and freight.
+modules: [scheduled_flights]
 ---
 
 # Day-of Operations

@@ -1,5 +1,6 @@
 ---
 description: Configure tax for scheduled-flight ticket sales — jurisdiction presets, inclusive vs exclusive pricing, a separate storefront pricing mode, and compound taxes.
+modules: [scheduled_flights]
 ---
 
 # Tax Setup

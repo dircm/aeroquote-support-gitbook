@@ -1,5 +1,6 @@
 ---
 description: Turn a route into bookable departures — recurring schedules, timezones and daylight saving, manual publishing, and auto-extend with horizon warnings.
+modules: [scheduled_flights]
 ---
 
 # Schedules & Publishing

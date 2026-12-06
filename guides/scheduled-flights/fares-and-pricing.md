@@ -1,5 +1,6 @@
 ---
 description: Price a scheduled route — per-leg or flat fares, through-booking discounts, fare classes with adjustments, operator-only fares, seat caps, and scheduled price changes.
+modules: [scheduled_flights]
 ---
 
 # Fares & Pricing

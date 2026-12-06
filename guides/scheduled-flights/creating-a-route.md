@@ -1,5 +1,6 @@
 ---
 description: Create a scheduled-flight route — stops, durations, seat capacity, public vs private visibility, flight numbers, display names, and route documents.
+modules: [scheduled_flights]
 ---
 
 # Creating a Route

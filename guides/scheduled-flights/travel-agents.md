@@ -1,5 +1,6 @@
 ---
 description: Register travel agents on your storefront — agent logins, commission tracking, card vs invoice payment terms, statements, and raising accounting invoices.
+modules: [scheduled_flights]
 ---
 
 # Travel Agents

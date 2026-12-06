@@ -2,6 +2,7 @@
 description: Manage confirmed flights from acceptance to completion.
 cover: ../../.gitbook/assets/bookingbanner.png
 coverY: -162
+modules: [bookings]
 ---
 
 # 📅 Bookings (Operators)
