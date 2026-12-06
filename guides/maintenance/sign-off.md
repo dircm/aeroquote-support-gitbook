@@ -2,6 +2,7 @@
 description: >-
   How to sign off a program item, what the signature records, and how to
   void a sign-off that was entered in error.
+modules: [maintenance]
 ---
 
 # Signing off

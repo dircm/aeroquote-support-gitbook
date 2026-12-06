@@ -2,6 +2,7 @@
 description: >-
   Book an aircraft out of availability for maintenance or other downtime,
   including when flight time limits are switched off.
+modules: [maintenance]
 ---
 
 # Book out

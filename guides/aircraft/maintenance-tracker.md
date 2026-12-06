@@ -2,6 +2,7 @@
 description: >-
   Where to start with the Maintenance Tracker, and how it sits alongside
   Maintenance Limits.
+modules: [maintenance]
 ---
 
 # Maintenance Tracker

@@ -2,6 +2,7 @@
 description: >-
   Invite a Maintenance Auditor with an access expiry, and what that
   read-only login can open.
+modules: [maintenance]
 ---
 
 # Auditor access

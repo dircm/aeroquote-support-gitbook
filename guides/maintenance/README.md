@@ -2,6 +2,7 @@
 description: >-
   How the Maintenance Tracker is switched on, what each Maintenance menu
   page is for, and which role can see or change records.
+modules: [maintenance]
 ---
 
 # Maintenance (MRO)

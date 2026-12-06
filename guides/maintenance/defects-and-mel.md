@@ -2,6 +2,7 @@
 description: >-
   Raise a defect, defer it against the MEL or CDL, rectify it and close it.
   Each signed action uses your AeroQuote password.
+modules: [maintenance]
 ---
 
 # Defects and MEL / CDL

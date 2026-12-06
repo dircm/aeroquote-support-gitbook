@@ -2,6 +2,7 @@
 description: >-
   The Run Out Report: horizons, forecasts, program items, components,
   component meters and life-limit rows.
+modules: [maintenance]
 ---
 
 # Run Out Report

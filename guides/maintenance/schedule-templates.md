@@ -2,6 +2,7 @@
 description: >-
   Build a maintenance schedule template, publish a frozen version, and
   apply it to an aircraft without filling last-done automatically.
+modules: [maintenance]
 ---
 
 # Schedule templates

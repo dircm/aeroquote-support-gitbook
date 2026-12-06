@@ -2,6 +2,7 @@
 description: >-
   Tech log pages, uplifts and acceptances from the Crew app, and how to
   record a release on the web.
+modules: [maintenance]
 ---
 
 # Tech Log

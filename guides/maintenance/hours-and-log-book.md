@@ -2,6 +2,7 @@
 description: >-
   Confirm flight hours on the web, set up the hours meter, reconcile the
   log book and export it.
+modules: [maintenance]
 ---
 
 # Hours and the log book

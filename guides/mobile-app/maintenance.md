@@ -1,3 +1,7 @@
+---
+modules: [maintenance]
+---
+
 # Maintenance in the Crew app
 
 The Crew app shows maintenance on the **Aircraft** tab and on a flight leg. Two operator settings are separate.

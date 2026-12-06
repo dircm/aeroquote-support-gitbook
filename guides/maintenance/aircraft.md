@@ -2,6 +2,7 @@
 description: >-
   The Maintenance aircraft list, including maintenance-only aircraft that
   stay out of quoting and the Aircraft menu.
+modules: [maintenance]
 ---
 
 # Maintenance aircraft

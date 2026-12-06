@@ -2,6 +2,7 @@
 description: >-
   Record History filters and exports, maintenance attachments, and the
   transfer pack you download when an aircraft changes hands.
+modules: [maintenance]
 ---
 
 # Record history and the transfer pack
