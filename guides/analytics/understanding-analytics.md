@@ -1,6 +1,7 @@
 ---
 description: >-
   Read booking stats, charts, and fleet utilisation on the Analytics page.
+modules: [bookings]
 ---
 
 # Understanding Analytics

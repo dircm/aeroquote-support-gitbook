@@ -2,6 +2,7 @@
 description: >-
   Short hops that take off again within 10 minutes are stored as one recorded
   flight with no track.
+modules_all: [bookings, flight_tracking]
 ---
 
 # Circuit sessions

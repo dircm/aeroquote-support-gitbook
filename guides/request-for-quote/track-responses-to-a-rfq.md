@@ -2,6 +2,7 @@
 description: >-
   The RFQs you send to External Operators are designed to be responded to
   0nline.
+modules: [rfq]
 ---
 
 # Track Responses to a RFQ

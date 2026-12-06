@@ -1,6 +1,7 @@
 ---
 description: >-
   Access crew and external-operator flight manifests for operational bookings.
+modules: [bookings]
 ---
 
 # Flight Manifests

@@ -1,5 +1,6 @@
 ---
 description: Convert an accepted quote into a flight.
+modules: [bookings]
 ---
 
 # Create a Flight from a Quote

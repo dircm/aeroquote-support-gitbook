@@ -1,3 +1,7 @@
+---
+modules: [rfq]
+---
+
 # Creating a Request For Quote
 
 {% hint style="info" %}

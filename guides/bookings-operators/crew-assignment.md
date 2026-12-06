@@ -1,5 +1,6 @@
 ---
 description: Assign pilots and crew to flights.
+modules: [bookings]
 ---
 
 # 👨‍✈️ Crew Assignment

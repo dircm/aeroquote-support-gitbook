@@ -2,6 +2,7 @@
 description: >-
   Learn how to use AeroQuote's Request for Quote (RFQ) feature to automatically
   request quotes from aircraft operators external to your business.
+modules: [rfq]
 ---
 
 # Request For Quote

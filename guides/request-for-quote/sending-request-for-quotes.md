@@ -1,3 +1,7 @@
+---
+modules: [rfq]
+---
+
 # Sending Request For Quotes
 
 Once you have generated a Quote with an External Aircraft the RFQs will be automatically created (see [creating-a-request-for-quote.md](creating-a-request-for-quote.md "mention"))&#x20;

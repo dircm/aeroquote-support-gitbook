@@ -2,6 +2,7 @@
 description: >-
   Live flight tracking for bookings — automatic detection via FlightRadar24,
   crew mobile updates, maps, and multi-leg rotation handling.
+modules_all: [bookings, flight_tracking]
 ---
 
 # 📡 Flight Tracking

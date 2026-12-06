@@ -3,6 +3,7 @@ description: >-
   The Flights Dashboard is a real-time operations display designed to give your
   team a live overview of all flight activity. It's purpose-built for
   wall-mounted TVs or a second monitor
+modules: [bookings]
 ---
 
 # Flights Dashboard

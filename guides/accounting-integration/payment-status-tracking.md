@@ -1,5 +1,6 @@
 ---
 icon: sack-dollar
+modules: [bookings]
 ---
 
 # Payment Status Tracking

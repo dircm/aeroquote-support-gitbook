@@ -1,5 +1,6 @@
 ---
 description: Step-by-step guide to creating a flight using the flight builder.
+modules: [bookings]
 ---
 
 # Creating a Flight
