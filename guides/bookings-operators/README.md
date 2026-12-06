@@ -2,6 +2,7 @@
 description: Manage confirmed flights from acceptance to completion.
 cover: ../../.gitbook/assets/bookingbanner.png
 coverY: -162
+modules: [bookings]
 ---
 
 # 📅 Flights (Operators)
@@ -13,6 +14,8 @@ Flights are included in the Bookings Module, which is a paid upgrade. The Settin
 Flights are confirmed flying — charter, repositioning, maintenance, training, private, and more. Once a customer accepts a quote, convert it to a flight to manage the full lifecycle: crew, passengers, cargo, and status.
 
 This module used to be called Bookings. The name is now Flights so the same list can hold other types of flying alongside charter. See [October 2026](../../whats-new/october-2026.md).
+
+Selling individual seats on recurring routes instead of whole-aircraft charters? See the [Scheduled Flights guides](../scheduled-flights/README.md) — every published departure is backed by a booking, so everything here still applies.
 
 ***
 
