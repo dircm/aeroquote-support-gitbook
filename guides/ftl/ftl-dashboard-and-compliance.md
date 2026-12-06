@@ -3,6 +3,7 @@ description: >-
   Monitor crew duty hours and flight time against your FTL profile, set your
   operations manual daily flight-time cap, and download the Flight and Duty
   Time Summary.
+modules: [ftl]
 ---
 
 # FTL Dashboard & Summary

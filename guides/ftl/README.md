@@ -1,3 +1,7 @@
+---
+modules: [ftl]
+---
+
 # ⏱️ Flight Time Limits
 
 When **FTL / Crew Limits** is enabled, AeroQuote tracks crew duty and flight hours against configurable profiles, as a planning and record-keeping aid. Your operations manual governs.
