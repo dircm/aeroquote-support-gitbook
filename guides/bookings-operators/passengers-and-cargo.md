@@ -1,5 +1,6 @@
 ---
 description: Manage passenger manifests and cargo for each flight.
+modules: [bookings]
 ---
 
 # 👥 Passengers & Cargo
