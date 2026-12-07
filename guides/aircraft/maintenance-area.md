@@ -1,0 +1,65 @@
+---
+description: >-
+  The Maintenance area: its own menu and home page, the Operations |
+  Maintenance switcher, who lands where, and the maintenance permissions.
+modules: [maintenance]
+---
+
+# Maintenance area
+
+When your operator has the [Maintenance Tracker](maintenance-tracker.md), everything for looking after your aircraft lives in its own **Maintenance area**. It uses the same login and the same pages as before. Only the menu around them changes.
+
+{% hint style="info" %}
+The Maintenance area appears only when the Maintenance Tracker is on for your operator. Without it, the menu is unchanged and **Fleet Hours** stays where it was.
+{% endhint %}
+
+***
+
+## Switch between Operations and Maintenance
+
+If you use both sides of AeroQuote (for example quotes and bookings as well as maintenance), the top of the menu shows a switcher:
+
+**Operations | Maintenance**
+
+* Click **Maintenance** to open the Maintenance area. You go back to the last maintenance page you had open, or to the **Maintenance home** page the first time.
+* Click **Operations** to go back to the last operations page you had open, or to the Home dashboard.
+
+The switcher remembers your last page on each side until you sign out.
+
+## Maintenance home
+
+**Maintenance home** lists the maintenance sections you can open, such as **Overview**, **Run Out Report**, **Aircraft**, **Defects**, **Tech Log**, **MEL / CDL**, **Hours & Log Book**, **Daily Logs**, **Trend**, **Schedule templates**, **Record History** and **Fleet Hours**. You only see the sections your role allows.
+
+Links in emails, PDFs and the Crew app still open the same pages as before.
+
+## Who lands where after signing in
+
+| User | After signing in |
+| ---- | ---------------- |
+| Uses operations and maintenance | Home dashboard, with the switcher at the top of the menu |
+| Maintenance only (for example a Maintenance Viewer, Engineer or Manager with no quotes, bookings or contacts access) | **Maintenance home** |
+| Maintenance Auditor | Maintenance **Overview**, as before |
+| Crew and staff without maintenance access | Unchanged. They do not see the switcher |
+
+## Maintenance permissions
+
+These permissions are set on roles in **Settings → Permissions**. Each one is separate, so you can give technicians, certifying engineers and supervisors only what they need.
+
+| Permission | What it allows |
+| ---------- | -------------- |
+| Maintenance - View | Open the maintenance pages read-only |
+| Maintenance - View Records | Record History and exports |
+| Maintenance - Sign Off | Certify work: sign off items, defects and releases |
+| Maintenance - Manage | Maintenance set-up and corrections |
+| Maintenance - Record Own Time | Clock on and off jobs and enter your own time. Does not allow certifying or approving |
+| Maintenance - Work Job Cards | Record findings and action taken, and mark work done (not certified) |
+| Maintenance - Approve Time | Approve or reject other people's time. Nobody can approve their own time |
+| Maintenance - Manage Work Orders | Customers, work orders, job cards, templates and labour rates |
+
+{% hint style="warning" %}
+**Record Own Time**, **Work Job Cards**, **Approve Time** and **Manage Work Orders** are for the maintenance shop, which is not switched on yet. They are not given to any role automatically. Until the shop is on, someone with only these permissions sees the Maintenance home page and a note that shop tools will appear there.
+{% endhint %}
+
+People with **Sign Off** can also record their own time and work job cards. People with **Manage** can do everything in the table except approve their own time.
+
+Crew use maintenance features in the AeroQuote Crew app. **Daily Log - Use** turns on the daily log, and **Aircraft - Maintenance Totals** lets crew record hours. Crew can raise defects on aircraft they are rostered on. None of these open the Maintenance area on the web.
