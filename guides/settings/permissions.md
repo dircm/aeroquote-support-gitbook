@@ -106,11 +106,44 @@ To restore access:
 
 ---
 
+## Maintenance roles
+
+Aircraft edit on its own does not open the due list, defects, the tech log, hours or record history. It can open **Maintenance → Aircraft**. Assign a maintenance permission, or one of the roles below, for the rest of the menu.
+
+| Role | What they can do |
+| ---- | ---------------- |
+| **Maintenance Viewer** | Open Maintenance and read records, including schedule templates. Cannot change them |
+| **Maintenance Engineer** | A viewer, plus sign off work, defects and releases, and record hours and baselines |
+| **Maintenance Manager** | An engineer, plus maintenance set-up: program items, components, meters, the MEL, and publishing a schedule template |
+| **Maintenance Auditor** | Read-only, with an **Auditor access expiry**. See below |
+
+Roles that could already edit aircraft when these roles were added may also have **Maintenance - View** and **Maintenance - Manage**. Check the role if a button is missing.
+
+---
+
+## Maintenance - View
+
+**Maintenance - View** opens the Maintenance section for reading, including **Schedule templates**. It does not allow sign-off or set-up.
+
+See [Maintenance overview](../maintenance/README.md#who-can-do-what).
+
+---
+
+## Maintenance - Manage
+
+**Maintenance - Manage** is maintenance set-up and corrections: program items, components, component meters, the MEL / CDL library, schedule templates (publish and apply), and correcting an hours-meter reading.
+
+**Edit item** and **Void sign-off** on a program item still use aircraft edit permission.
+
+See [Run Out Report](../maintenance/run-out-report.md) and [Schedule templates](../maintenance/schedule-templates.md).
+
+---
+
 ## Aircraft - Maintenance Totals
 
-The **Aircraft - Maintenance Totals** permission controls who can set or update a dated maintenance baseline on the web and in the Crew app. Aircraft edit permission also allows this.
+**Aircraft - Maintenance Totals** or **Maintenance - Manage** can set or update a dated maintenance baseline, on the web and in the Crew app. Recording an hours-meter reading uses **Aircraft - Maintenance Totals** (or aircraft edit / **Maintenance - Sign Off** when the office enters it on the web). **Set up hours meter** uses **Maintenance - Manage**.
 
-By default it is granted to the account administrator, manager, chief pilot and crew roles. An account administrator can add or remove it from a role on this page.
+**Maintenance Engineer** and **Maintenance Manager** include this permission. An account administrator can add or remove it from a role on this page.
 
 See [Update a baseline](../aircraft/maintenance-limits.md#update-a-baseline).
 
@@ -118,27 +151,35 @@ See [Update a baseline](../aircraft/maintenance-limits.md#update-a-baseline).
 
 ## Maintenance - Sign Off
 
-The **Maintenance - Sign Off** permission controls who can record a program-item sign-off on the Maintenance Tracker. It is granted by default to every role that has aircraft edit permission. An account administrator can add or remove it from a role on this page.
+The **Maintenance - Sign Off** permission controls who can record a program-item sign-off, sign a defect action (defer, rectify, close) and **Record release**. It is not granted by aircraft edit permission. **Maintenance Engineer** and **Maintenance Manager** include it.
 
-See [Record a sign-off](../aircraft/maintenance-tracker.md#record-a-sign-off).
+See [Signing off](../maintenance/sign-off.md).
 
 ---
 
 ## Maintenance - View Records
 
-The **Maintenance - View Records** permission controls who can open **Record history** and export it as CSV or PDF. It is granted by default to every role that has aircraft edit permission. An account administrator can add or remove it from a role on this page.
+The **Maintenance - View Records** permission controls who can open **Record History** and export it as CSV or PDF, including the transfer pack. It is not granted by aircraft edit permission. **Maintenance Viewer**, **Maintenance Engineer**, **Maintenance Manager** and **Maintenance Auditor** include it.
 
-See [Record history](../aircraft/maintenance-tracker.md#record-history).
+See [Record history](../maintenance/record-history.md).
+
+---
+
+## Aircraft - Book Out
+
+The **Aircraft - Book Out** permission controls who can book an aircraft out of availability, edit that block, or cancel it. It works whether or not flight time limits are switched on.
+
+See [Book out](../maintenance/book-out.md).
 
 ---
 
 ## Maintenance Auditor
 
-The **Maintenance Auditor** role is a standing invited login for a CASA or other auditor. It has only **Maintenance - View Records** and aircraft view permission, so the auditor can read and export maintenance records but cannot change them.
+The **Maintenance Auditor** role is a standing invited login for someone who needs to read maintenance records. It has **Maintenance - View Records** and aircraft view, so the auditor can read and export maintenance records and cannot change them.
 
 When you assign this role, an **Auditor access expiry** date is required. Access remains valid through that date and is refused from the day after, including any session that is still open. The expiry is shown on the staff list under **Auditor access**.
 
-Auditors see every aircraft in the operator. They land on the Run Out Report, and their navigation is limited to **Run Out Report** and **Record history**. Exports from Record history are written to the audit trail.
+Auditors can open the read-only Maintenance pages (overview, run out report, defects, tech log, MEL / CDL, hours and log book, and record history) for every aircraft in the operator. They do not see **Fleet Hours** or **Schedule templates**. Exports from Record History are written to the audit trail.
 
-See [Maintenance Auditor logins](../aircraft/maintenance-tracker.md#maintenance-auditor-logins).
+See [Auditor access](../maintenance/auditor-access.md).
 

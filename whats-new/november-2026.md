@@ -20,9 +20,9 @@ The Maintenance Tracker on production now keeps a CASA-oriented audit trail of m
 - **Record history** (per aircraft or all aircraft) is a read-only view behind **Maintenance - View Records**, with **Export CSV** and **Export PDF**.
 - A **Maintenance Auditor** can be invited with an **Auditor access expiry**. They have read-only access to every aircraft in the operator. Access is refused from the day after expiry, including existing sessions. Exports are written to the audit trail.
 
-Dates these went live (Australia/Brisbane, AEST) are listed in [CASA audit trail — what is live](../guides/aircraft/maintenance-tracker.md#casa-audit-trail--what-is-live).
+The same records are now covered, without a dated change list, in [Record history](../guides/maintenance/record-history.md).
 
-See [Maintenance Tracker](../guides/aircraft/maintenance-tracker.md) and [Permissions](../guides/settings/permissions.md).
+See [Maintenance (MRO)](../guides/maintenance/README.md) and [Permissions](../guides/settings/permissions.md).
 
 ## Add and edit flights on Flight Logs
 
@@ -59,4 +59,4 @@ The **Maintenance Tracker** add-on is now documented for operators who have it s
 - **Update baseline** sets absolute TTIS, landings and engine cycles as at a date and time. Older flights do not contribute. You can enter TTIS as **Decimal** or **hh:mm** (1209.6 is 1209:36). This needs the **Aircraft - Maintenance Totals** permission or aircraft edit permission, and is available on the web and in the Crew app.
 - Crew can set and edit live flight times in the app — **Off Block**, **Departure**, **ETD** (until departed), **ETA** (while airborne), **Arrival** and **On Block**. Those times override FlightAware and Flightradar24. Crew cannot edit older Flight Log entries in the app.
 
-See [Maintenance Tracker](../guides/aircraft/maintenance-tracker.md), [Maintenance Limits](../guides/aircraft/maintenance-limits.md) and [Flight Status](../guides/mobile-app/flight-status.md).
+See [Maintenance (MRO)](../guides/maintenance/README.md), [Maintenance Limits](../guides/aircraft/maintenance-limits.md) and [Flight Status](../guides/mobile-app/flight-status.md).
