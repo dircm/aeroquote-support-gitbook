@@ -91,3 +91,16 @@ Each company can be a shop customer only once. Editing a shop customer never cha
 On a customer you can tick the **maintenance-only aircraft** they own. When you add a maintenance-only aircraft under **Maintenance → Aircraft**, you can also pick its shop customer, and the aircraft list shows a **Customer** column.
 
 Anyone who can open the maintenance shop can view customers. Adding and editing them needs **Maintenance - Manage Work Orders** or **Maintenance - Manage**. Maintenance Auditors stay read-only.
+
+## Work orders and the job board
+
+When the maintenance shop is on, **Work orders** appears in the Maintenance area menu.
+
+- **Job board**: one column per status (Draft, Open, In progress, Awaiting parts, QA). Filter by customer or aircraft. Switch to **List** to see closed and cancelled work orders too.
+- **New work order**: choose the customer, the aircraft (or none for a component or bench job), the type and a title. You can also add the customer's PO or authorisation, planned start and promised dates, and an estimate total.
+- **Numbers** come from **Shop settings**: your prefix and the next number, for example `WO-0001`. A number is never used twice.
+- **Status**: open a work order and use the **Move to** buttons. Cancelling needs a reason. Every change is recorded in the work order's **Activity** list.
+
+Generic aircraft (no registration) cannot have work orders.
+
+Anyone who can open the maintenance shop can view work orders. Creating them and changing their status needs **Maintenance - Manage Work Orders** or **Maintenance - Manage**.
