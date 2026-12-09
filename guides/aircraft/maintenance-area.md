@@ -137,3 +137,16 @@ Recording findings and marking work done needs **Maintenance - Work Job Cards**,
 When you add a job card to a work order, choose a **Template**. It fills in anything you leave blank, and anything you type wins. Retire templates you no longer use: they are hidden from the template list but kept on job cards already made from them.
 
 Anyone who can open the maintenance shop can view templates. Adding, editing and retiring them needs **Maintenance - Manage Work Orders** or **Manage**.
+
+### Clock on and off
+
+**Clock on / off** in the Maintenance area menu records time against work orders. It is designed for a phone or a hangar tablet.
+
+- Choose a **Work order** and, if you like, a **Job card**, then tap **Clock on**. The time comes from AeroQuote, not from your device.
+- You can only be clocked on to one job at a time. To move to another job, choose it and tap **Switch job**. This clocks you off the current job and on to the new one. Tapping twice does not open a second clock.
+- Tap **Clock off** when you finish. **Today** lists your entries and their times.
+- You can only clock on to work orders that are open, in progress, awaiting parts or in QA.
+
+Supervisors with **Maintenance - Approve Time** also see **Who is clocked on**. Clocks left open longer than the **stale clock** hours in Shop settings are highlighted. They are never closed automatically, so ask the person to clock off.
+
+Time recorded here waits for approval. Clocking on and off needs **Maintenance - Record Own Time**, **Sign Off** or **Manage**, and **Clock on and off** must be turned on in Shop settings.
