@@ -48,7 +48,7 @@ One limit applies to all your aircraft. The longest limit you can set is 30 d 23
 ### When the limit is exceeded
 
 * **Follow the limit**: always return to base when the wait is longer than the limit.
-* **Use the cheaper price**: price each aircraft both ways (returning to base and staying away) and keep whichever is cheaper. The draft says which was used, for example "VH-ABC: returning to base is cheaper (returning to base A$4,200.00, staying away A$5,000.00 ex tax)."
+* **Use the cheaper price**: price each aircraft both ways (returning to base and staying away) and keep whichever is cheaper. The draft says which was used, for example "Cessna Caravan: returning to base is cheaper (returning to base A$4,200.00, staying away A$5,000.00 ex tax)."
 
 ### Minimum time at base
 
@@ -58,7 +58,7 @@ Enter the shortest time the aircraft should spend on the ground at base, in **da
 
 When a return to base is triggered, AeroQuote works out the time at base from the wait between legs minus the flights home and back (using the durations already calculated for the quote; it does not make an extra iFlightPlanner call). If that would be less than the minimum, the aircraft **stays away** instead, and the draft says why, for example:
 
-> VH-ABC: returning to base from Katherine would leave only 1 h at base (minimum 2 h; ferries home and back take 2 h); quoted staying away.
+> Cessna Caravan: returning to base from Katherine would leave only 1 h at base (minimum 2 h; ferries home and back take 2 h); quoted staying away.
 
 This check does not apply when the aircraft is **already at base** (no ferry is added). Daily charges still count only the days the aircraft is away when it does fly home, and the full stay when it stays away.
 
@@ -79,7 +79,7 @@ The draft shows a line for each option that was changed, for example:
 
 > Rounded up to the nearest A$100 (was A$12,343.25).
 
-> VH-ABC: price kept at the minimum of A$12,350.00 (rounding down to the nearest A$100 would have been A$12,300.00).
+> Cessna Caravan: price kept at the minimum of A$12,350.00 (rounding down to the nearest A$100 would have been A$12,300.00).
 
 The same lines go into the draft quote's operator notes. The heading of **Quoting rules** shows whether rounding is on, for example "prices rounded up to the nearest A$100".
 
@@ -104,13 +104,13 @@ All quoting rule changes apply to new email requests. To update a draft that alr
 
 ## When the email asks for a particular aircraft
 
-Requesters sometimes ask for an aircraft by name, for example "Can you quote the Conquest?". AeroQuote reads that from the email and makes sure a matching aircraft is in the draft, even when it's dearer than the other options. This works for ACS table emails (the text above the table) and for emails the AI reads.
+Requesters sometimes ask for an aircraft by name, for example "Can you quote the Conquest?". AeroQuote reads that from the email and makes sure a matching aircraft is in the draft, even when it's dearer than the other options.
 
 **What it understands**
 
 * A **type or model**, as people write it: a common name ("Conquest", "King Air", "Caravan", "Navajo"), the full model ("Cessna 441 Conquest II"), or an ICAO type code ("C441", "BE20", "B200").
 * A **category**, for example "Turboprop".
-* A **registration**, for example "VH-JFO". The 3-letter callsign ("JFO") works too.
+* A **registration**, or the aircraft's callsign.
 
 AeroQuote matches these against each aircraft's ICAO type code, name, manufacturer, category and registration, and knows common names. "Conquest" matches a Cessna 441 Conquest II (C441), and "King Air" or "B200" matches a Beechcraft King Air (BE20).
 
@@ -126,11 +126,11 @@ The requested aircraft still has to pass the normal checks: it must be in the au
 
 The draft shows a line starting with ✈, and the option is marked **requested**. For example:
 
-> Requested Conquest: Cessna 441 Conquest II VH-JFO is in the options, ahead of cheaper aircraft (see the options over the limit).
+> Requested Conquest: Cessna 441 Conquest II is in the options, ahead of cheaper aircraft (see the options over the limit).
 
 If no matching aircraft can be quoted, the draft has the normal best options and a line in red saying why:
 
-> Requested Conquest: all booked or unavailable on these dates (VH-JFO is not available: …); quoted the best options without it.
+> Requested Conquest: all booked or unavailable on these dates; quoted the best options without it.
 
 > Requested King Air: no matching aircraft in the fleet; quoted the best options without it.
 
