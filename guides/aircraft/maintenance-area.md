@@ -104,3 +104,14 @@ When the maintenance shop is on, **Work orders** appears in the Maintenance area
 Generic aircraft (no registration) cannot have work orders.
 
 Anyone who can open the maintenance shop can view work orders. Creating them and changing their status needs **Maintenance - Manage Work Orders** or **Maintenance - Manage**.
+
+### Intake and release readings
+
+On a work order for an aircraft, **Aircraft readings** records the aircraft's time in service, landings and cycles when it arrives (**Intake**) and when it leaves (**Release**).
+
+- The form is filled in from the aircraft's **confirmed** totals. If you change any value, enter a reason.
+- Each reading shows the difference against the aircraft's current totals.
+- If the aircraft has sectors whose hours are not yet confirmed, an amber warning shows them. Readings use confirmed totals only.
+- Record the intake before the release. You can correct a reading until the work order is closed or cancelled.
+
+Readings are kept on the work order only. They never change the aircraft's hours, landings or cycles. To update those, use the aircraft's maintenance baseline as usual.
