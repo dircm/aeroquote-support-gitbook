@@ -78,3 +78,16 @@ When the maintenance shop is switched on for your company, a **Shop settings** l
 {% hint style="info" %}
 The maintenance shop is not switched on for any company yet. Until it is, the Shop settings page is not available.
 {% endhint %}
+
+## Shop customers
+
+When the maintenance shop is on, **Customers** appears in the Maintenance area menu. Each shop customer is linked to one of your companies, so billing and contacts stay in one place:
+
+- **From an existing company**: choose the company and the customer takes its name.
+- **New company**: leave Company as "New company" and enter the name. AeroQuote creates the company for you at the same time.
+
+Each company can be a shop customer only once. Editing a shop customer never changes the company record.
+
+On a customer you can tick the **maintenance-only aircraft** they own. When you add a maintenance-only aircraft under **Maintenance → Aircraft**, you can also pick its shop customer, and the aircraft list shows a **Customer** column.
+
+Anyone who can open the maintenance shop can view customers. Adding and editing them needs **Maintenance - Manage Work Orders** or **Maintenance - Manage**. Maintenance Auditors stay read-only.
