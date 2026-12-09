@@ -166,3 +166,20 @@ Time recorded here waits for approval. Clocking on and off needs **Maintenance -
 Approved time is for your shop records. It never changes aircraft hours.
 
 My timesheet needs **Maintenance - Record Own Time**, **Sign Off** or **Manage**. Approve time needs **Maintenance - Approve Time** or **Manage**. Labour rates needs **Maintenance - Manage Work Orders** or **Manage**.
+
+### Work packs and job cards
+
+On a work order, **Issue work pack (PDF)** prints the work pack for the hangar. It includes:
+
+- the work order, customer, customer reference or PO, and dates
+- the aircraft registration, type and serial number
+- the intake reading
+- every job card in order, with findings, a box for the action taken, and boxes to hand-sign and stamp. Job cards that need an independent inspection also get an **Inspected by** row
+- the aircraft's due items and its open or deferred defects, with the MEL or CDL item and rectify-by date
+- approved hours for each person
+
+On a job card, **Print job card** prints that card on its own.
+
+Each print is an **issue** with a number (issue 1, 2 and so on). AeroQuote keeps exactly what was printed, so **Re-print** on the work order always gives the same document as the original issue, even if the work order has changed since. To print the current state, issue a new work pack. The footer shows the issue number, who issued it and when, and a fingerprint that identifies that exact document.
+
+Issuing a work pack needs **Maintenance - Manage Work Orders** or **Manage**. Printing a job card also works with **Maintenance - Work Job Cards** or **Sign Off**. Anyone who can open the maintenance shop can re-print an earlier issue. Cancelled work orders and job cards cannot be printed. Every issue and re-print is recorded in the history.
