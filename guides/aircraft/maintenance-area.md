@@ -63,3 +63,18 @@ These permissions are set on roles in **Settings → Permissions**. Each one is 
 People with **Sign Off** can also record their own time and work job cards. People with **Manage** can do everything in the table except approve their own time.
 
 Crew use maintenance features in the AeroQuote Crew app. **Daily Log - Use** turns on the daily log, and **Aircraft - Maintenance Totals** lets crew record hours. Crew can raise defects on aircraft they are rostered on. None of these open the Maintenance area on the web.
+
+## Maintenance shop settings
+
+When the maintenance shop is switched on for your company, a **Shop settings** link appears in the Maintenance area menu and on the Maintenance home page. Only people with **Maintenance - Manage** can change these settings. Everyone else who can open the Maintenance area can view them.
+
+| Setting | What it does |
+| ------- | ------------ |
+| Work order prefix | Letters, numbers and dashes, up to 10 characters (for example `WO`). It is saved in capitals and starts each work order number |
+| Next work order number | The number the next work order will use |
+| Clock on/off | Lets technicians clock on and off jobs |
+| Stale clock warning (hours) | How long someone can stay clocked on before they are flagged for review |
+
+{% hint style="info" %}
+The maintenance shop is not switched on for any company yet. Until it is, the Shop settings page is not available.
+{% endhint %}
