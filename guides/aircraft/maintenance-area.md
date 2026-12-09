@@ -129,3 +129,11 @@ Each work order has **Job cards**, one for each piece of work.
 {% endhint %}
 
 Recording findings and marking work done needs **Maintenance - Work Job Cards**, **Sign Off** or **Manage**. Adding, editing, ordering, cancelling and reopening job cards needs **Maintenance - Manage Work Orders** or **Manage**. Nothing on a closed or cancelled work order can be changed.
+
+### Job card templates
+
+**Job card templates** in the Maintenance area menu keep the job cards you use often. Each template has a title, ATA chapter, instructions, estimated hours and an independent-inspection flag.
+
+When you add a job card to a work order, choose a **Template**. It fills in anything you leave blank, and anything you type wins. Retire templates you no longer use: they are hidden from the template list but kept on job cards already made from them.
+
+Anyone who can open the maintenance shop can view templates. Adding, editing and retiring them needs **Maintenance - Manage Work Orders** or **Manage**.
