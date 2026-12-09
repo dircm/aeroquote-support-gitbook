@@ -150,3 +150,19 @@ Anyone who can open the maintenance shop can view templates. Adding, editing and
 Supervisors with **Maintenance - Approve Time** also see **Who is clocked on**. Clocks left open longer than the **stale clock** hours in Shop settings are highlighted. They are never closed automatically, so ask the person to clock off.
 
 Time recorded here waits for approval. Clocking on and off needs **Maintenance - Record Own Time**, **Sign Off** or **Manage**, and **Clock on and off** must be turned on in Shop settings.
+
+### Timesheets and approving time
+
+**My timesheet** shows your time for the week, including clocked time and time you enter yourself. Use the arrows to move between weeks.
+
+- **Add time**: choose a work order and, if you like, a job card. Leave the job card blank for time on the work order as a whole. Enter the date and either a start and end time or the hours worked. You cannot enter time for a future date, and one entry can be at most 24 hours.
+- **Edit** or **Void** your own time until it is approved. Voiding needs a reason. If a supervisor rejects your time, you see their reason; edit the entry and it goes back for approval.
+- Approved time cannot be changed. Choose **Correct** and give a reason. The approved entry is voided and the corrected entry goes back for approval.
+
+**Approve time** lists all time waiting for approval, both clocked and entered. You can approve one entry, tick several and choose **Approve selected**, or **Reject** an entry with a reason. Nobody can approve their own time, even with **Maintenance - Manage**. Your own entries are shown but must be approved by someone else. The top of the page shows each person's approved and pending hours for the week, and each work order shows its approved and pending hours.
+
+**Labour rates** holds your hourly rates, such as LAME or Apprentice. Each rate has an **effective from** date. To change a rate, add it again with the same name and a new date. Under **Grades**, choose the rate for each person. When time is approved, the person's rate on the date of the work is saved with it, so later rate changes do not alter approved time.
+
+Approved time is for your shop records. It never changes aircraft hours.
+
+My timesheet needs **Maintenance - Record Own Time**, **Sign Off** or **Manage**. Approve time needs **Maintenance - Approve Time** or **Manage**. Labour rates needs **Maintenance - Manage Work Orders** or **Manage**.
