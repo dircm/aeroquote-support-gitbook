@@ -115,3 +115,17 @@ On a work order for an aircraft, **Aircraft readings** records the aircraft's ti
 - Record the intake before the release. You can correct a reading until the work order is closed or cancelled.
 
 Readings are kept on the work order only. They never change the aircraft's hours, landings or cycles. To update those, use the aircraft's maintenance baseline as usual.
+
+### Job cards
+
+Each work order has **Job cards**, one for each piece of work.
+
+- **Add job card**: choose a manual job card, one of the aircraft's **due items** or an **open defect**. The title and ATA chapter fill in from the due item or defect, and you can change them. You can also set estimated hours and mark the card as needing an independent inspection.
+- Use the arrows to put job cards in order.
+- Open a job card to record **Findings** and **Action taken**, **Start** it, and **Mark work done**. You can also add **photos and documents** (JPEG, PNG, HEIC or PDF) on work orders for an aircraft.
+
+{% hint style="info" %}
+**Mark work done** records who did the work and when. It is **not** a certification, and it does not sign off the due item or rectify the defect. Certification comes with maintenance sign-off later.
+{% endhint %}
+
+Recording findings and marking work done needs **Maintenance - Work Job Cards**, **Sign Off** or **Manage**. Adding, editing, ordering, cancelling and reopening job cards needs **Maintenance - Manage Work Orders** or **Manage**. Nothing on a closed or cancelled work order can be changed.
