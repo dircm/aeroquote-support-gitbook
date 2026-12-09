@@ -5,6 +5,7 @@
 ## What's New
 
 * [What's New](whats-new/README.md)
+  * [December 2026](whats-new/december-2026.md)
   * [November 2026](whats-new/november-2026.md)
   * [October 2026](whats-new/october-2026.md)
   * [September 2026](whats-new/september-2026.md)
@@ -80,6 +81,8 @@
   * [Creating a Request (Operators)](guides/requests/creating-a-request-operators.md)
   * [Creating a Request (Brokers)](guides/requests/creating-a-request-brokers.md)
   * [Using the Estimator](guides/requests/using-the-estimator.md)
+  * [🆕 Email requests: reply wording](guides/requests/email-requests-reply-wording.md)
+  * [🆕 Email requests: price each day separately](guides/requests/email-requests-price-each-day.md)
 * [Quotes](guides/quotes/README.md)
   * [Create a Quote from a Request (Operators)](guides/quotes/create-a-quote-from-a-request-operators.md)
   * [Create a Quote from a Request (Brokers)](guides/quotes/create-a-quote-from-a-request-brokers.md)
