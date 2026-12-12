@@ -57,7 +57,7 @@ Each aircraft has several configuration tabs:
 | [**Cost Simulator**](cost-simulator.md) | Test pricing before going live |
 | [**Images**](aircraft-images.md) | Photos for quotes and documents |
 | [**Maintenance Limits**](maintenance-limits.md) | TTIS, landings, cycles, dated baselines and tracked items |
-| [**Maintenance Tracker**](maintenance-tracker.md) | Run Out Report, program items, Due Items (add-on module) |
+| [**Maintenance Tracker**](maintenance-tracker.md) | Index of the Maintenance Tracker. The task guides are under [Maintenance (MRO)](../maintenance/README.md) |
 
 ---
 

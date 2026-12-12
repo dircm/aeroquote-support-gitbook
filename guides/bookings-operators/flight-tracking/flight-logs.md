@@ -50,12 +50,12 @@ For a flight that **is on a booking**, see [Flights on a booking](#flights-on-a-
 
 **Confirm hours** is offered when either of those is on. Confirming does not change the flight times. It records you as the reviewer and posts the hours once.
 
-Hours that come from flight tracking (FlightAware or Flightradar24), or from flights you add on Flight Logs, stay pending until someone with aircraft edit permission confirms them. They do not count towards aircraft totals or the [Run Out Report](../../aircraft/maintenance-tracker.md) until then.
+Hours that come from flight tracking (FlightAware or Flightradar24), or from flights you add on Flight Logs, stay pending until someone with aircraft edit permission confirms them on the web. They do not count towards aircraft totals or the [Run Out Report](../../maintenance/run-out-report.md) until then. There is no **Confirm hours** screen in the Crew app.
 
 - A count of **N flights pending hours confirmation** is shown at the top of Flight Logs, and each such flight has an **Hours pending confirmation** badge.
-- Open a flight, review the times under **Confirm hours**, then click **Confirm hours**.
+- Open a flight, review the times under **Confirm hours**, then click **Confirm hours**. A reason is required only when you change the values. The choices are **Checked against tech log**, **Matches hours meter**, **Pilot entry confirmed, no change**, **Late entry from paper log**, **Time in service adjusted** and **Other** (Other needs a note).
 - Or tick several pending flights that are not on a booking, and click **Confirm N selected**. Booking flights are confirmed one at a time.
-- The [Run Out Report](../../aircraft/maintenance-tracker.md) also has an amber link, **N flights pending hours confirmation — review in Flight Logs**.
+- **Maintenance → Overview** shows the same amber link, **N flights pending hours confirmation — review in Flight Logs**.
 
 An **On Block** time that crew record in the Crew app for their booking leg is confirmed automatically. The office does not need to confirm it again.
 
@@ -71,7 +71,7 @@ Once a flight's hours are confirmed:
 - If you change the aircraft, the hours move from the old aircraft to the new one.
 - If you clear the on-block time, or clear departure or arrival so TTIS cannot be calculated, the hours are taken back and the flight shows as not confirmed when the on-block time is cleared.
 
-There is no Confirm hours screen in the Crew app. Crew cannot edit older Flight Log entries in the app; change those on the web with aircraft edit permission, or edit a booking flight's times on the booking.
+Crew cannot edit older Flight Log entries in the app; change those on the web with aircraft edit permission, or edit a booking flight's times on the booking. See [Hours and the log book](../../maintenance/hours-and-log-book.md).
 
 ## Hours flown
 

@@ -20,7 +20,7 @@ Designed for **pilots, crew, and operations staff** who need quick access in the
 * **Log Position & Update ETA** — Report GPS position and update estimated arrival during flights
 * **Calendar Sync** — Sync flight schedules to your device calendar
 * **Booking Sharing** — Share the customer booking link
-* **Aircraft & Fleet** — View fleet aircraft you have been assigned to. If the Maintenance Tracker is on, **Due Items** and **Maintenance totals** appear on each aircraft card. Operators without the module still see the **Aircraft** tab and profile avatar, but no maintenance features
+* **Aircraft & Fleet** — Open the **Aircraft** tab. **TTIS**, **landings** and **cycles** pills show when Aircraft Maintenance is on. The Maintenance Tracker adds **Due Items** and **Report defect**. **Maintenance totals** needs both. Crew without aircraft edit or a maintenance permission see the aircraft they have been assigned. Everyone else sees the operator's whole fleet. See [Maintenance in the Crew app](maintenance.md)
 * **Offline Support** — All operations work without internet; data syncs automatically when connectivity returns
 * **Push Notifications** — Receive real-time alerts for booking updates
 * **Help & Getting Started** — In-app help guide with swipe-through pages on first launch
