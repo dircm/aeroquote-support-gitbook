@@ -127,6 +127,7 @@
   * [📊 Flight Status](guides/bookings-operators/booking-status.md)
   * [Map-based route editing](guides/bookings-operators/map-route-editing.md)
   * [General Items](guides/bookings-operators/general-items.md)
+  * [Automatic cost and price updates](guides/bookings-operators/automatic-cost-and-price-updates.md)
   * [Flight Manifests](guides/bookings-operators/booking-manifests.md)
 * [📡 Flight Tracking](guides/bookings-operators/flight-tracking/README.md)
   * [Enabling & Configuration](guides/bookings-operators/flight-tracking/enabling-and-configuration.md)

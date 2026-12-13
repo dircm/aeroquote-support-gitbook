@@ -128,5 +128,6 @@ You may be able to:
 
 ## Next Steps
 
+- [Automatic cost and price updates](automatic-cost-and-price-updates.md) — Itinerary changes update the cost and price, and can become an amendment
 - [Booking Status](booking-status.md) — Update flight status
 - [Sending Confirmations](sending-confirmations.md) — Notify customers of changes
