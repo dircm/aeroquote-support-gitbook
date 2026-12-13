@@ -19,7 +19,7 @@ Settings is organized into several tabs:
 | [**Billing**](billing.md) | Subscription management and payment |
 | [**Integrations**](integrations.md) | Connect Xero, QuickBooks, and other services |
 | [**Modules**](modules.md) | Enable/disable app features |
-| **Charter Flight defaults** | Charter reminder emails, passenger and cargo weights, parking time, and crew duty defaults. This used to be labelled Booking defaults. |
+| **Charter Flight defaults** | Passenger and cargo weights, parking time, and crew duty defaults. This used to be labelled Booking defaults. Charter reminder emails are now under [Customer Emails](emails/customer-emails.md). |
 | [**Default Units**](default-units.md) | Older combined page. Currency is now under Localization. |
 | [**Fuel Discounts**](fuel-discounts.md) | Set up negotiated fuel pricing |
 | [**Banner Images**](banner-images.md) | Image library for quotes |
@@ -34,6 +34,7 @@ Some settings have dedicated pages accessible from the Settings area:
 | Page | Purpose |
 |------|---------|
 | [**Permissions**](permissions.md) | User access control and roles |
+| [**Customer Emails**](emails/customer-emails.md) | Reminder and thank-you emails to your customers, and your review link |
 | [**Terms & Conditions**](terms-and-conditions.md) | Manage customer-facing T&Cs |
 | [**Custom Charges**](custom-charges.md) | Sector, landing, and duration overrides |
 | [**Tax Setup**](tax-setup.md) | GST / VAT / sales tax breakdowns on customer pages and PDFs |

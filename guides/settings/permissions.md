@@ -173,6 +173,14 @@ See [Book out](../maintenance/book-out.md).
 
 ---
 
+## Customer Emails - Manage
+
+The **Customer Emails - Manage** permission controls who can open **Settings → Customer Emails**, turn the reminder and follow-up emails on or off, edit their wording and save the review link. The **Account Administrator** and **Manager** roles have it by default.
+
+See [Customer Emails](emails/customer-emails.md).
+
+---
+
 ## Maintenance Auditor
 
 The **Maintenance Auditor** role is a standing invited login for someone who needs to read maintenance records. It has **Maintenance - View Records** and aircraft view, so the auditor can read and export maintenance records and cannot change them.
