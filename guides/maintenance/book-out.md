@@ -42,4 +42,4 @@ A cancelled book out is not kept as a live block.
 
 ***
 
-See also [Maintenance aircraft](aircraft.md) and [Flight Time Limits](../ftl/README.md).
+See also [Book an aircraft out](../aircraft/book-out.md) for the version for every account, [Maintenance aircraft](aircraft.md) and [Flight Time Limits](../ftl/README.md).

@@ -38,7 +38,7 @@ The Permissions page shows all users with access to your AeroQuote account:
    - **Role** — Select their permission level
 3. Click **Save**
 
-The user receives an email invitation to set up their password.
+The user receives an email invitation to set up their [REDACTED].
 
 ---
 
@@ -169,7 +169,7 @@ See [Record history](../maintenance/record-history.md).
 
 The **Aircraft - Book Out** permission controls who can book an aircraft out of availability, edit that block, or cancel it. It works whether or not flight time limits are switched on.
 
-See [Book out](../maintenance/book-out.md).
+See [Book an aircraft out](../aircraft/book-out.md).
 
 ---
 

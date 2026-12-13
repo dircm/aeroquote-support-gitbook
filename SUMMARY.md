@@ -41,6 +41,7 @@
     * [🆕 Cost Types](guides/aircraft/cost-types.md)
   * [Cost Simulator](guides/aircraft/cost-simulator.md)
   * [Aircraft Images](guides/aircraft/aircraft-images.md)
+  * [Book an aircraft out](guides/aircraft/book-out.md)
   * [Adding aircraft (with External Operator)](guides/aircraft/adding-aircraft-with-external-operator.md)
   * [Maintenance Limits](guides/aircraft/maintenance-limits.md)
   * [Maintenance Tracker](guides/aircraft/maintenance-tracker.md)
