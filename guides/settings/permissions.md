@@ -38,7 +38,7 @@ The Permissions page shows all users with access to your AeroQuote account:
    - **Role** — Select their permission level
 3. Click **Save**
 
-The user receives an email invitation to set up their [REDACTED].
+The user receives an email invitation to set up their password.
 
 ---
 
