@@ -1,10 +1,42 @@
 ---
 description: >-
-  Defects, the tech log, hours confirmation, schedule templates, maintenance
-  roles and the transfer pack, now in the Maintenance guides.
+  Customers can download quote documents, book an aircraft out, automatic cost
+  and price updates on flights, customer follow-up emails, and the Maintenance
+  guides.
 ---
 
 # December 2026
+
+## Customers can download your quote documents
+
+The documents you select in the **Documents** step of a quote now appear as a **Documents** section on the online quote your customer opens. Each has a **Download** button, so they don't need the email attachments. The quote's own PDF downloads in the style you picked.
+
+* Anyone with the quote link can download. No customer login is needed.
+* Remove a document from **Selected Documents** and it disappears from the online quote straight away.
+* Downloads stop when the quote expires. An accepted quote keeps its documents.
+* Each download is recorded in **Quote Events**. You don't get a notification.
+
+See [Using Documents in a Quote](../guides/documents/using-documents-in-a-quote.md#customers-can-download-the-selected-documents).
+
+## Book an aircraft out
+
+Take an aircraft out of availability for a grounding, inspection, cross hire or time parked. Click **Book out** on the aircraft's row in the Aircraft list, or use the **Book outs** section on the aircraft's page. It needs the **Aircraft - Book Out** permission, and it works whether or not you use flight time limits.
+
+The quote, enquiry and flight builders now show a green, amber or red status dot next to each aircraft, and warn you when a quote or flight overlaps a book out. Warnings never stop you choosing an aircraft.
+
+See [Book an aircraft out](../guides/aircraft/book-out.md).
+
+## Flight cost and price now update automatically
+
+When you add, edit or delete a leg or general item on a charter flight, insert a stop, or change its aircraft, the flight's cost and price now update to match. A message shows the old and new figures. The original figures are kept, so you can click **Revert to original** or **Create amendment**.
+
+See [Automatic cost and price updates](../guides/bookings-operators/automatic-cost-and-price-updates.md).
+
+## Customer Emails
+
+**Settings → Customer Emails** is now the home for your automatic customer emails. You can set departure reminders for charter flights, scheduled flights and tours, and a new thank-you follow-up after the trip with an optional review button and book-again button. Nothing is sent until you turn an email on.
+
+See [Customer Emails](../guides/settings/emails/customer-emails.md).
 
 ## Maintenance guides
 
