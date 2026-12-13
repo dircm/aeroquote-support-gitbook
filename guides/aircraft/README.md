@@ -28,7 +28,7 @@ The Aircraft page shows all aircraft in your account:
 | **Homebase** | Default location for positioning calculations |
 | **Status** | Active or inactive |
 
-Click any aircraft to view and edit its details.
+Click any aircraft to view and edit its details. If you have the **Aircraft - Book Out** permission, each row also has a **Book out** button. See [Book an aircraft out](book-out.md).
 
 ---
 
@@ -93,6 +93,10 @@ Each aircraft has several configuration tabs:
 
 {% content-ref url="maintenance-tracker.md" %}
 [maintenance-tracker.md](maintenance-tracker.md)
+{% endcontent-ref %}
+
+{% content-ref url="book-out.md" %}
+[book-out.md](book-out.md)
 {% endcontent-ref %}
 
 ---
