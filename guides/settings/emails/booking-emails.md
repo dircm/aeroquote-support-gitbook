@@ -14,12 +14,19 @@ These emails are sent during the booking lifecycle — from confirmation through
 
 ### Departure reminders
 
-These are optional. Nothing is sent until you turn a reminder on and save it. You can write two for charter flights and two for scheduled flights. Each one has days and hours before departure, a subject, and a message. Type `{operator}` where you want your operator name.
+These are optional. Nothing is sent until you turn a reminder on and save it. You can write two for charter flights, two for scheduled flights and two for tours. Each one has days and hours before departure, a subject, and a message. Type `{operator}` where you want your operator name.
+
+All of them are set up under **Settings → Customer Emails**. See [Customer Emails](customer-emails.md).
 
 | | |
 | --- | --- |
-| **Charter** | **Settings → Charter Flight defaults**. Sent to the primary contact. A link to their booking page is added at the end. |
-| **Scheduled** | **Scheduled Flights → Branding → Booking email**. Sent to each paid passenger. A link to that passenger's ticket is added at the end. |
+| **Charter** | Sent to the person who booked. A link to their booking page is added at the end. |
+| **Scheduled** | Sent to each paid passenger. A link to that passenger's ticket is added at the end. |
+| **Tours** | Sent to the person who booked the tour. A link to their booking is added at the end. |
+
+### Post-flight follow-up
+
+An optional thank-you email, sent some hours after the trip finishes, with an optional review button and book-again button. It is set up under **Settings → Customer Emails**. See [Customer Emails](customer-emails.md).
 
 ### Booking Confirmation
 

@@ -14,6 +14,7 @@ AeroQuote sends emails automatically in response to events, on a schedule, or wh
 | --------------------------------------------- | --------------------------------------------------------------------------------------- |
 | [**Quote Emails**](quote-emails.md)           | Emails related to quotes — sent to customers, operators, and external operators         |
 | [**Booking Emails**](booking-emails.md)       | Emails related to bookings — sent to customers, crew, operators, and external operators |
+| [**Customer Emails**](customer-emails.md)     | Optional reminders before departure and a thank-you follow-up after the trip, set up under Settings → Customer Emails |
 | [**Admin Emails**](admin-emails.md)           | Account, subscription, and integration emails — sent to operators                       |
 | [**Email Tracking**](email-tracking.md)       | Open and link-click tracking for customer quote and booking emails                      |
 
