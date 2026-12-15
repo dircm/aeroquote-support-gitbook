@@ -6,22 +6,18 @@ description: Invite a staff member so they can choose their own password, and ma
 
 Staff invites give someone a login to your AeroQuote account. They choose their own password from the invite email, and accepting the invite confirms their email address.
 
-{% hint style="info" %}
-**Being rolled out.** These invite and email features are being turned on for operators in stages. If your account doesn't show them yet, they aren't switched on for you. Contact AeroQuote support if you'd like them.
-{% endhint %}
-
 ***
 
 ## Invite a staff member
 
 1. From the sidebar, open **Staff**
-2. Click **Add Staff**
+2. Click **Invite staff member**
 3. Enter their name and email, and choose their roles. You can only give roles whose permissions you have yourself
 4. Click **Send invite**
 
 They'll get an email to choose their own password. The invite lasts 7 days.
 
-When invites are switched on for your account, new staff are always invited this way. You don't create a password for them.
+New staff are always invited this way. You don't create a password for them.
 
 ***
 

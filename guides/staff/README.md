@@ -32,9 +32,11 @@ Use the search bar to quickly find staff members by name or email.
 
 ## Adding a Staff Member
 
-### Step 1: Open the Add Form
+New people who need to log in are added by **invite**, so they choose their own password. See [Invite staff](../invites/invite-staff.md).
 
-Click the **Add Staff** button (top right of the Staff list).
+### Step 1: Open the Invite Form
+
+Click the **Invite staff member** button (top right of the Staff list).
 
 ### Step 2: Enter Details
 
