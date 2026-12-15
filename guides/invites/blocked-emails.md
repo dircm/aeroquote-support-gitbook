@@ -7,7 +7,7 @@ description: Why AeroQuote didn't send an email, what always sends, and how to u
 Sometimes AeroQuote doesn't send an email to an address. The **Blocked emails** page shows you when that happened and why.
 
 {% hint style="info" %}
-**Being rolled out.** These invite and email features are being turned on for operators in stages. If your account doesn't show them yet, they aren't switched on for you. Contact AeroQuote support if you'd like them.
+**Coming soon.** Holding system emails for addresses that aren't confirmed yet, and spotting bounced addresses, aren't switched on yet. Until they are, nothing is held back and no address is flagged. Invites are available to every account now.
 {% endhint %}
 
 ***

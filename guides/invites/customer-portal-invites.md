@@ -7,11 +7,7 @@ description: Email a customer an invite to the passenger portal for a private ro
 Customers you've given access to a private route can use your passenger portal. A portal invite tells them they have access and lets them open the portal in one click.
 
 {% hint style="info" %}
-**Being rolled out.** These invite and email features are being turned on for operators in stages. If your account doesn't show them yet, they aren't switched on for you. Contact AeroQuote support if you'd like them.
-{% endhint %}
-
-{% hint style="info" %}
-The customer portal is part of **Scheduled Flights** and is only available on private routes.
+The customer portal is part of **Scheduled Flights** and is only available on private routes. Customer invites need your passenger portal turned on in your Scheduled Flights settings.
 {% endhint %}
 
 ***

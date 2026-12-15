@@ -7,14 +7,14 @@ description: How AeroQuote confirms an email address, and why it matters.
 AeroQuote confirms that an email address belongs to the person using it before sending them system emails. This keeps your reports and notices away from mistyped or wrong addresses.
 
 {% hint style="info" %}
-**Being rolled out.** These invite and email features are being turned on for operators in stages. If your account doesn't show them yet, they aren't switched on for you. Contact AeroQuote support if you'd like them.
+**Coming soon.** Holding system emails for addresses that aren't confirmed yet, and spotting bounced addresses, aren't switched on yet. Until they are, nothing is held back and no address is flagged. Invites are available to every account now.
 {% endhint %}
 
 ***
 
 ## Addresses you already had
 
-Every email address that was already in your account when this was switched on counts as confirmed. Nothing you send today stops.
+Every email address that is already in your account when this is switched on will count as confirmed. Nothing you send today will stop.
 
 ***
 

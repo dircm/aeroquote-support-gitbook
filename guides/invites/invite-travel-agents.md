@@ -6,10 +6,6 @@ description: Invite travel agents to your agent booking pages so they can set th
 
 Travel agents sign in to your branded agent pages to book on behalf of their customers. You invite them by email, and they choose their own password.
 
-{% hint style="info" %}
-**Being rolled out.** These invite and email features are being turned on for operators in stages. If your account doesn't show them yet, they aren't switched on for you. Contact AeroQuote support if you'd like them.
-{% endhint %}
-
 ***
 
 ## Send an invite

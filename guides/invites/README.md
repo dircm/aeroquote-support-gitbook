@@ -6,10 +6,6 @@ description: Invite staff, travel agents, customer portal contacts and aircraft 
 
 Invites are how people get access to your AeroQuote account and portals. You enter their email, AeroQuote emails them a link, and they set themselves up. You never choose or share a password for anyone.
 
-{% hint style="info" %}
-**Being rolled out.** These invite and email features are being turned on for operators in stages. If your account doesn't show them yet, they aren't switched on for you. Contact AeroQuote support if you'd like them.
-{% endhint %}
-
 ***
 
 ## Who you can invite
@@ -53,4 +49,4 @@ When you reach a limit, AeroQuote tells you which one. Revoke invites that are n
 
 Invites always send to a new address, because accepting an invite is how an address is confirmed. See [How email verification works](email-verification.md).
 
-The one exception is an address where email has **bounced** or been **marked as spam**. AeroQuote won't send an invite there until the address is fixed or cleared. See [Blocked emails](blocked-emails.md).
+Once bounce detection is switched on (it's coming soon), the one exception will be an address where email has **bounced** or been **marked as spam**. AeroQuote won't send an invite there until the address is fixed or cleared. See [Blocked emails](blocked-emails.md).
