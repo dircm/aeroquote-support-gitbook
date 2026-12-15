@@ -104,6 +104,7 @@ A staff member can exist without a user account (e.g., a pilot who doesn't need 
 
 ## Next Steps
 
+- [Invite staff](../invites/invite-staff.md) — Invite people to log in and manage pending invites
 - [Booking Management](../bookings-operators/README.md) — Learn how to assign crew to flights
 - [Permissions](../settings/permissions.md) — Control user access levels
 - [Settings](../settings/README.md) — Configure your account
