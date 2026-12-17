@@ -43,6 +43,7 @@
   * [Aircraft Images](guides/aircraft/aircraft-images.md)
   * [Book an aircraft out](guides/aircraft/book-out.md)
   * [Adding aircraft (with External Operator)](guides/aircraft/adding-aircraft-with-external-operator.md)
+  * [🆕 Generic aircraft types](guides/aircraft/generic-aircraft.md)
   * [Maintenance Limits](guides/aircraft/maintenance-limits.md)
   * [Maintenance Tracker](guides/aircraft/maintenance-tracker.md)
 * [🛠️ Maintenance (MRO)](guides/maintenance/README.md)
