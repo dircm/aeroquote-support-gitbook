@@ -18,6 +18,10 @@ coverY: 91.751179245283
 
 <figure><img src="../../.gitbook/assets/customlocation.jpg" alt=""><figcaption></figcaption></figure>
 
-6. Click Save to create the new airport.  You may search for your airport anywhere you see a departure or arrival location box.
+6. Click Save to create the new airport. You may search for your airport anywhere you see a departure or arrival location box.
+
+{% hint style="info" %}
+Saving a custom airport does not add it to a quote or RFQ. Airports from the AeroQuote database work the same way. On the quote or RFQ, search in the departure and arrival fields, select the airport for each end of the route, and confirm both before you send.
+{% endhint %}
 
 <figure><img src="../../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>

@@ -30,6 +30,14 @@ Each email is classified by how it is triggered:
 | **Automatic**      | The system sends the email in response to an event (e.g. a customer accepts a quote)                             |
 | **Scheduled**      | A background job checks for conditions on a regular interval and sends the email when met (e.g. expiry warnings) |
 
+{% hint style="warning" %}
+**User-initiated** emails wait for an explicit send. That includes the quote email to a customer, RFQ emails to external operators (**Send All Now** and individual sends), and booking emails to customers, crew, and external operators.
+
+**Automatic** and **Scheduled** emails do not ask again. They go out when the event happens or the schedule is due — for example a customer accepts a quote, an external operator replies to an RFQ, a payment is recorded, or an expiry warning or customer reminder is due. Customer reminders and follow-ups only run after you turn them on under **Settings → Customer Emails**.
+
+A test quote or test RFQ still uses these same rules. Clicking send, including **Send All Now**, emails the live recipients. If the test triggers an event, the automatic email for that event is sent as well.
+{% endhint %}
+
 ***
 
 ## Who Receives Emails
