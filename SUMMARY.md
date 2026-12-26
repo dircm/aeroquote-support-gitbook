@@ -167,3 +167,7 @@
   * [Offline Mode & Data Sync](guides/mobile-app/offline-and-sync.md)
   * [Push Notifications](guides/mobile-app/push-notifications.md)
   * [Calendar Sync](guides/mobile-app/calendar-sync.md)
+* [📱 AeroQuote Admin App](guides/admin-app/README.md)
+  * [Quotes in AeroQuote Admin](guides/admin-app/quotes.md)
+  * [Flights and Email Requests in AeroQuote Admin](guides/admin-app/flights-and-email-requests.md)
+  * [AeroQuote Admin notifications](guides/admin-app/notifications.md)
