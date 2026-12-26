@@ -1,6 +1,6 @@
 # Push Notifications
 
-The AeroQuote Crew app supports push notifications to keep your team informed of booking updates and flight events in real time.
+The AeroQuote Crew app supports push notifications to keep your team informed of booking updates and flight events in real time. The Admin app also receives push notifications for flights, quotes and messages.
 
 ## Setup
 
@@ -21,6 +21,14 @@ Notifications are sent for key flight events:
 * **Flight arrival detected** — When the flight tracking provider detects your aircraft has arrived
 * **Flight data sync** — Silent background notifications that keep flight times and status up to date
 * **Check-in sync** — Silent background notifications that update passenger check-in state across devices
+* **Roster** — A publish, change or unpublish, a leave decision, a swap request, or a swap or open-shift decision. Staff Rostering is available when enabled for your operator. Contact AeroQuote support to enable it.
+* **Messages** — A new direct message, flight thread message, or broadcast. Message Center is available when enabled for your operator. Contact AeroQuote support to enable it.
+
+Silent background sync notifications stay silent. They update flight times, status and check-in state in the background and do not play a sound or show an alert.
+
+### AeroQuote notification sound
+
+Updated Crew and Admin apps play the custom AeroQuote chime for alerts. On Android, those updated apps register new notification channels that use this chime, so you can set sound and vibration per category in system settings. Install the latest Crew app and Admin app to get the chime.
 
 <!-- 📸 PLACEHOLDER: Screenshot of an iOS rich notification with the route map image expanded -->
 <!-- Suggested filename: .gitbook/assets/mobile-push-notification-ios.png -->
@@ -42,7 +50,9 @@ On iOS, notifications include a **route map image** showing the flight path — 
 
 ## Tapping a Notification
 
-Tapping a notification opens the app and navigates directly to the relevant booking or flight detail screen. For flight status notifications, a confirmation sheet appears automatically.
+Tapping a notification opens the app and navigates directly to the relevant booking, flight, roster or message screen. For flight status notifications, a confirmation sheet appears automatically.
+
+See [My Roster and the Crew app](../staff-rostering/my-roster.md) and [Message Center](../message-center/README.md).
 
 ## Troubleshooting
 

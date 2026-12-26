@@ -57,6 +57,14 @@ Confirm the crew assignment.
 
 ***
 
+## Roster cautions
+
+Staff Rostering is available when enabled for your operator. Contact AeroQuote support to enable it. When it is on, the **Crew** tab and the crew search show roster cautions next to the person. Amber is a warning, for approved leave or a published off or leave day that overlaps the flight. Blue is information, when someone included on the roster has no published duty covering that flight.
+
+Roster cautions are advisory. You can still add the person and save the booking. They are independent of [Flight Time Limits](../ftl/README.md). See [Staff Rostering](../staff-rostering/README.md#crew-assignment-cautions).
+
+***
+
 ## Multi-Leg Assignments
 
 For trips with multiple legs, you can:
