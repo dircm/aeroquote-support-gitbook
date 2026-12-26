@@ -35,12 +35,15 @@ The card also shows:
 
 * a status chip
 * **Tech log sync: …**
-* an hours-alert banner when hours need attention
 * an **N open defects** badge
 * **Due Items** or **Due Items (N)**, with a coloured dot for the worst item (red, amber or green). The button does not say **OK**, **Due soon** or **Overdue**. Those words are on the rows inside **Due Items**
 * **Hours reconciliation**
 * **Report defect**
 * **MEL / CDL**
+* **Open tech log entry**, when crew tech log entries are enabled for your operator
+* **Trend readings**, when trend readings are enabled for your operator
+
+Pull down on the aircraft list, or tap **Refresh**, to reload the aircraft cards.
 
 **Maintenance totals** is on the card only when Aircraft Maintenance and the Maintenance Tracker are both on.
 
@@ -53,6 +56,8 @@ Crew who do not have aircraft edit, **Maintenance - View**, **Maintenance - View
 Everyone else sees the operator's whole fleet.
 
 ## Due Items
+
+**Due Items** needs an internet connection. Offline, the button stays visible and shows **Offline**. The due list is not loaded until the device is back online. The screen says **Due items need an internet connection. They will load automatically when you're back online.**
 
 Tap **Due Items**. The screen title is **Due Items · VH-ABC**, using that aircraft's registration.
 
@@ -87,6 +92,8 @@ The update needs a connection. It is not queued. Offline, the app shows **Connec
 ## Tech log
 
 **Tech log** is on a flight leg card inside the booking. It needs the Maintenance Tracker. The server decides whether you can edit the page or accept the aircraft.
+
+This per-leg Tech Log is a different record from a [crew tech log entry](../maintenance/crew-tech-log-entries.md). When tech log entries are enabled, the same leg also shows **Open tech log entry**.
 
 ### Acceptance
 
@@ -148,6 +155,10 @@ Started from a flight leg, the report says **Linked to this leg**.
 
 The screen says **This is your report. The maintenance controller confirms, defers or closes it on the web.**
 
+{% hint style="warning" %}
+Defects must also be endorsed on the paper maintenance release.
+{% endhint %}
+
 With no connection, the defect and its photos wait to send. The detail can show **Pending sync**.
 
 ## On Block and confirmed hours
@@ -171,4 +182,4 @@ Do these on the web, not in the app:
 | Confirm hours that are still pending | Flight Logs |
 | Defer, rectify or close a defect | **Maintenance → Defects** |
 
-See [Maintenance (MRO)](../maintenance/README.md) for the web steps, and [Flight Status](flight-status.md) for the other flight times.
+See [Maintenance (MRO)](../maintenance/README.md) for the web steps, [Crew tech log entries](../maintenance/crew-tech-log-entries.md), [Trend readings](../maintenance/trend-readings.md) and [Flight Status](flight-status.md) for the other flight times.

@@ -27,8 +27,24 @@ Actions you take while offline are queued locally:
 * Block off and block on times
 * ETA updates
 * GPS position logs
+* Tech log entries, including sectors, uplifts, submit and sign
+* Trend readings
+* Flight summary edits, including times, missed sectors and Hobbs
+* Messages replies and other message actions
 
 These are stored in an outbox and automatically sent to the server when connectivity returns. You'll see a **sync pending** indicator next to any queued action. Failed syncs are retried with exponential backoff (up to 5 minutes between retries).
+
+A handover tech log entry can be edited offline. It cannot be submitted while the screen shows **Waiting for the previous tech log entry to be closed**. See [Crew tech log entries](../maintenance/crew-tech-log-entries.md#offline-handover).
+
+Messages shows **Offline — showing cached messages. Replies will queue.** while the device is disconnected.
+
+## Actions that need a connection
+
+These actions need internet. They are not queued:
+
+* **Due Items** — offline, the button shows **Offline**
+* PDF exports, including a tech log entry PDF that is not already on the device, and **Trend reading PDF**
+* Roster swap and open-shift actions, including offering a swap and claiming or cancelling a claim
 
 <!-- 📸 PLACEHOLDER: Screenshot showing the sync pending indicator next to a queued check-in, and the offline banner -->
 <!-- Suggested filename: .gitbook/assets/mobile-offline-sync.png -->
@@ -41,10 +57,10 @@ These are stored in an outbox and automatically sent to the server when connecti
 
 ## Tips
 
-* **Don't worry about signal** — Complete your check-ins, flight status updates, ETA changes, and position reports as normal. Everything queues safely.
+* **Don't worry about signal** — Complete your check-ins, flight status updates, ETA changes, position reports, tech log entries, trend readings, flight summary edits and Messages replies as normal. Those actions queue safely. Due Items, PDF exports, and roster swap or open-shift actions need a connection.
 * **Force a sync** — If you need the latest data right now, pull to refresh on the Bookings screen.
 * **Restarting the app** — All local data and pending actions survive app restarts. Nothing is lost.
 
 {% hint style="success" %}
-The app is designed so that boarding and flight operations are **never blocked** by connectivity issues. Check-in passengers, mark departures, and record arrivals — the data will sync when it can.
+Boarding and flight operations can continue with no connection. Check-in passengers, mark departures, and record arrivals — the data will sync when it can. Due Items, PDF exports, and roster swap or open-shift actions still need a connection.
 {% endhint %}

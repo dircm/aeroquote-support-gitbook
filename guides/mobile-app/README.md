@@ -12,18 +12,37 @@ Designed for **pilots, crew, and operations staff** who need quick access in the
 
 ## Key Features
 
-* **Dashboard** — At-a-glance view of your next flight, active bookings, and fleet status
-* **Bookings & Flights** — Browse all bookings, view flight legs with departure/arrival times, routes, and crew
+* **Home** — At-a-glance view of your next flight, active bookings, and fleet status. See [Dashboard](dashboard.md)
+* **Bookings & Flights** — Browse all bookings, view flight legs with departure/arrival times, routes, and crew. After a completed booking, review the [flight summary](../bookings-operators/flight-summary.md)
 * **Passenger Management** — View contact details, edit weights, add and remove passengers on flights
 * **Passenger Check-In** — Check in passengers and cargo via toggle or QR code scanner
 * **Flight Status** — Record **Off Block**, **Departure**, **Arrival** and **On Block**; adjust **ETD** and **ETA**; receive automatic notifications from Flightradar24 and FlightAware. Crew-entered times override tracking, and **On Block** marks hours as confirmed
 * **Log Position & Update ETA** — Report GPS position and update estimated arrival during flights
 * **Calendar Sync** — Sync flight schedules to your device calendar
 * **Booking Sharing** — Share the customer booking link
+* **Messages** — Message Ops from **More**, or from a booking with **Message Ops about this flight**, when Messages is on for your operator
 * **Aircraft & Fleet** — Open the **Aircraft** tab. **TTIS**, **landings** and **cycles** pills show when Aircraft Maintenance is on. The Maintenance Tracker adds **Due Items** and **Report defect**. **Maintenance totals** needs both. Crew without aircraft edit or a maintenance permission see the aircraft they have been assigned. Everyone else sees the operator's whole fleet. See [Maintenance in the Crew app](maintenance.md)
-* **Offline Support** — All operations work without internet; data syncs automatically when connectivity returns
+* **Crew tech log entries and trend readings** — When enabled for your operator, start a tech log entry and record trend readings from the aircraft. See [Crew tech log entries](../maintenance/crew-tech-log-entries.md) and [Trend readings](../maintenance/trend-readings.md)
+* **Crew Limits** — Capacity and rolling limits, when flight and duty time limits are enabled. See [Crew Limits](crew-limits.md)
+* **Offline Support** — Check-in, flight status, tech log entries, trend readings, flight summary edits and Messages replies queue on the device and sync when connectivity returns. Some actions need a connection, including **Due Items**, PDF exports, and roster swap or open-shift actions. See [Offline Mode & Data Sync](offline-and-sync.md)
 * **Push Notifications** — Receive real-time alerts for booking updates
 * **Help & Getting Started** — In-app help guide with swipe-through pages on first launch
+
+## Navigation
+
+On a phone, the bottom bar is **Home**, **Bookings**, centre **Scan**, **Aircraft** and **More**.
+
+On a tablet, the same destinations sit on a side navigation rail, with **Scan** on the rail.
+
+**More** lists the items your operator has enabled:
+
+* **Crew Limits**
+* **My Activity**
+* **Staff Roster**
+* **Daily Flight Log**
+* **Tech Log**
+* **Profile & Settings**
+* **Messages**
 
 ## Supported Platforms
 
