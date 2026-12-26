@@ -19,6 +19,7 @@ Use Analytics to review how your operation is performing over time — booking v
 
 1. Click **Analytics** in the sidebar (under Bookings)
 2. The page loads with the default **Last 30 days** period and **All Aircraft** selected
+3. Use **Overview** or **Quotes**. When Email requests is enabled, **Email requests** is also shown. See [Analytics](README.md)
 
 ## Step 2: Filter the data
 

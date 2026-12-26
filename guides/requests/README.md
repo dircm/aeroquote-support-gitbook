@@ -30,3 +30,5 @@ The flow differs slightly depending on whether you operate your own fleet or bro
 {% content-ref url="creating-a-request-brokers.md" %}
 [creating-a-request-brokers.md](creating-a-request-brokers.md)
 {% endcontent-ref %}
+
+Charter requests that arrive by email, or that you paste or upload as a PDF, can wait on **Email requests** for review. Available when enabled for your operator. Contact AeroQuote support to enable it. See [Email requests](email-requests.md) and [Choosing a fuel stop for an email request](email-requests-fuel-stops.md).

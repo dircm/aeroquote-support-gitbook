@@ -92,6 +92,22 @@ Operators without these features do not see the maintenance screens in the web a
 
 ---
 
+## Features AeroQuote enables per operator
+
+Some optional features are switched on per operator by AeroQuote. Available when enabled for your operator. Contact AeroQuote support to enable it.
+
+| Feature | Where it appears |
+| --- | --- |
+| **Email requests** | Sidebar **Email requests**, **New from text / PDF** on Quotes, and the **Email requests** tab on Analytics. See [Email requests](../requests/email-requests.md) |
+| **Fuel stops on email requests** | Drafts on Email requests, when fuel and payload profiles are also on. See [Choosing a fuel stop for an email request](../requests/email-requests-fuel-stops.md) |
+| **Staff rostering** | Roster, leave, and roster settings, when enabled for your operator |
+| **Message Center** | Operations messaging and staff broadcasts, when enabled for your operator |
+| **Maintenance Tracker** | **Maintenance** menu. See [Maintenance (MRO)](../maintenance/README.md) |
+
+Per-user **Allow** or **Hide** on the staff form stays within the modules the operator already has. See [Module access for each staff member](staff-module-access.md).
+
+---
+
 ## Who Can Manage Modules
 
 Module subscription changes require the **billing.manage** permission, which is assigned to the **Account Administrator** role by default. Users without this permission can still see the Modules page but cannot subscribe or unsubscribe from paid modules.
