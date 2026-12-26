@@ -41,11 +41,14 @@ On your first visit, a **help guide** slides down from the top of the Dashboard 
 
 ## Navigation
 
-Use the bottom tab bar to navigate between the main sections:
+On a phone, use the bottom bar:
 
-* **Dashboard** — This screen
-* **Flights** — All your bookings
+* **Home** — This screen
+* **Bookings** — All your bookings
+* **Scan** — The centre button, for the QR code scanner
 * **Aircraft** — Your fleet
-* **Profile** — Account info and sign out
+* **More** — Crew Limits, My Activity, Staff Roster, Daily Flight Log, Tech Log, Profile & Settings and Messages, when those items are enabled
 
-A centre **Scan** button (floating action button) is always visible in the tab bar for quick access to the QR code scanner.
+On a tablet, the same destinations sit on a side navigation rail. **Scan** is on the rail.
+
+**More → Daily Flight Log** opens the aircraft list so you can start or open a tech log entry. **More → Tech Log** opens the aircraft list for the per-leg tech log and maintenance. See [Crew tech log entries](../maintenance/crew-tech-log-entries.md) and [Maintenance in the Crew app](maintenance.md).

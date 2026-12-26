@@ -15,6 +15,8 @@ The Bookings screen shows all your active bookings. Each booking card displays:
 
 Status badges include standard statuses (Confirmed, In Progress, Completed, Cancelled) plus **Overdue** — shown in red for bookings that have passed their scheduled end time without being completed.
 
+After a completed booking that is not scheduled, the list can also show **Summary due** or **Summary confirmed**. See [Flight summary after a completed flight](../bookings-operators/flight-summary.md).
+
 ### Filtering by Aircraft
 
 Use the aircraft filter chips at the top of the list to show only bookings for a specific aircraft. Tap **All** to reset the filter.
@@ -26,6 +28,10 @@ Pull down on the bookings list to manually trigger a data sync from the server.
 ## Booking Detail
 
 Tap a booking to see its details, including all flight legs. Each flight leg is tappable to open the full **Flight Detail** screen.
+
+On a completed booking that is not scheduled, open the flight summary from the booking. See [Flight summary after a completed flight](../bookings-operators/flight-summary.md).
+
+When Messages is on, tap **Message Ops about this flight** on the booking to start a message. Replies queue if the device is offline. See [Offline Mode & Data Sync](offline-and-sync.md).
 
 ## Flight Detail
 

@@ -11,6 +11,12 @@ modules: [maintenance]
 
 Crew report a defect in the Crew app with **Report defect**. The app does not call that a PIREP. On the web, that report is stored as a **PIREP**. Maintenance raises a **MAREP** on the web, or enters a PIREP on behalf of crew. Defer, rectify and close are signed with your password, on the web. See [Report defect](../mobile-app/maintenance.md#report-defect).
 
+{% hint style="warning" %}
+Defects must also be endorsed on the paper maintenance release.
+{% endhint %}
+
+A defect entered in the app, including one raised from a [crew tech log entry](crew-tech-log-entries.md), is an operational copy. The paper endorsement is still required.
+
 ***
 
 ## Raise a defect
@@ -87,4 +93,4 @@ When you defer against a library item, the defect shows the category, the calcul
 
 ***
 
-See also [Tech Log](tech-log.md), [Signing off](sign-off.md), [Record history](record-history.md) and [Maintenance in the Crew app](../mobile-app/maintenance.md).
+See also [Tech Log](tech-log.md), [Crew tech log entries](crew-tech-log-entries.md), [Signing off](sign-off.md), [Record history](record-history.md) and [Maintenance in the Crew app](../mobile-app/maintenance.md).

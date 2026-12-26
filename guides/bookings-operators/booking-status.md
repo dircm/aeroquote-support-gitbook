@@ -130,6 +130,8 @@ Every status change is recorded with:
 
 View the full audit trail in the [Amendments](amendments.md) section.
 
+After a completed booking that is not scheduled, the **Status** tab also shows the **Flight summary** card: **Awaiting crew confirm** or **Confirmed and locked**, Hobbs, the four times, and **Reopen summary** for office staff with edit permission. See [Flight summary after a completed flight](flight-summary.md).
+
 ***
 
 ## Tips
@@ -140,7 +142,7 @@ View the full audit trail in the [Amendments](amendments.md) section.
 
 * Assign aircraft registrations or flight numbers on bookings so flight tracking can identify your flights
 * Crew can override any automatic tracking data from the mobile app
-* The completion email with variance analysis is sent automatically after all flights finish — see [Sending Confirmations](sending-confirmations.md)
+* The completion email is sent after the flight summary is confirmed, and resent if the summary is reopened and confirmed again — see [Flight summary after a completed flight](flight-summary.md) and [Sending Confirmations](sending-confirmations.md#automatic-booking-completion-email)
 
 ***
 
@@ -149,4 +151,5 @@ View the full audit trail in the [Amendments](amendments.md) section.
 * [Flight Tracking](flight-tracking/) — Full guide: configuration, FR24 detection, multi-leg inference, completion vs expiry
 * [Flights Dashboard](bookings-dashboard.md) — Live ops map
 * [Amendments](amendments.md) — View full change history
+* [Flight summary after a completed flight](flight-summary.md) — Review, confirm and reopen the summary
 * [Sending Confirmations](sending-confirmations.md) — Customer communications and completion emails
