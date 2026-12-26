@@ -6,6 +6,8 @@ modules: [ftl]
 
 When **FTL / Crew Limits** is enabled, AeroQuote tracks crew duty, flight hours, and compliance against configurable profiles.
 
+Managing FTL needs the **FTL - Manage** permission (`ftl.manage`). See [Permissions](../settings/permissions.md).
+
 ## Guides
 
 * [FTL Dashboard & Compliance](ftl-dashboard-and-compliance.md) — duty overview, timeline, and reports

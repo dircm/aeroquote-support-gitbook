@@ -23,6 +23,8 @@ Access stays valid through that date. From the day after, it is refused, includi
 
 The role is read-only. It has **Maintenance - View Records** and aircraft view. It does not include sign-off, maintenance set-up, or **Fleet Hours**.
 
+The **Maintenance Auditor** role inherits Maintenance only, through the expiry date. **Allow** or **Hide** on the staff form **Modules** list still applies. See [Module access for each staff member](../settings/staff-module-access.md).
+
 ***
 
 ## What the auditor sees
@@ -39,4 +41,4 @@ A group view, where one login covers more than one operator, is separate. A grou
 
 ***
 
-See also [Record history and the transfer pack](record-history.md) and [Permissions](../settings/permissions.md).
+See also [Record history and the transfer pack](record-history.md), [Permissions](../settings/permissions.md) and [Module access for each staff member](../settings/staff-module-access.md).
