@@ -86,7 +86,7 @@ Add recurring costs that are automatically calculated on every quote for this ai
 Each cost has a **type** that determines how it's calculated (per hour, per sector, per passenger, per distance, daily, overnight, or ground time) and a **rule** that controls which flights it applies to (all sectors, charter only, or ferry only).
 
 {% hint style="info" %}
-See [Cost Types](cost-types.md) for a detailed explanation of each cost type, how it's calculated, and when to use it.
+See [Cost Types](cost-types.md) for a detailed explanation of each cost type, how it's calculated, and when to use it. To share rates and costs across aircraft, see [Cost Templates](costings/cost-templates.md).
 {% endhint %}
 
 ***
@@ -194,6 +194,7 @@ For a typical quote, AeroQuote calculates:
 ## Next Steps
 
 * [Cost Types](cost-types.md) — Detailed guide to each cost type and when to use it
+* [Cost Templates](costings/cost-templates.md) — Share rates and costs across aircraft
 * [Custom Airport Movement Charges](../custom-items/custom-airport-movement-charges.md) — Set your own charges at specific airports
 * [Cost Simulator](cost-simulator.md) — Test your pricing configuration
 * [Flight Performance](flight-performance.md) — Verify performance data

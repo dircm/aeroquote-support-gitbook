@@ -40,6 +40,7 @@
   * [Flight Performance](guides/aircraft/flight-performance.md)
   * [🆕 Costings](guides/aircraft/costings.md)
     * [🆕 Cost Types](guides/aircraft/cost-types.md)
+    * [Cost Templates](guides/aircraft/costings/cost-templates.md)
   * [Cost Simulator](guides/aircraft/cost-simulator.md)
   * [Aircraft Images](guides/aircraft/aircraft-images.md)
   * [Book an aircraft out](guides/aircraft/book-out.md)
