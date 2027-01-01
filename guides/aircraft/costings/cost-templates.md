@@ -130,7 +130,7 @@ Click **Undo** to reverse a sync. You can undo for **30 days**. If an aircraft w
 ## Limits
 
 * Partner aircraft, maintenance-only aircraft, and deleted aircraft cannot join a Cost Template
-* Per-route custom charges, durations, landing charges and capital costs are not carried by a Cost Template
+* Per-route custom charges, durations and landing charges are not carried by a Cost Template
 * Users without aircraft edit permission cannot open Cost Templates or sync changes
 
 ***
