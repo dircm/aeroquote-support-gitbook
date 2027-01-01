@@ -133,7 +133,7 @@ New quotes walk the tiers for each gap between charter flights. Quote and trip-b
 If this aircraft is linked to others, the tiers copy with the charge.
 
 {% hint style="success" %}
-**Example:** first hour free, $63/h for hours 2–3, $89.25/h from hour 4. A 5-hour wait is $0 + $63 + $63 + $89.25 + $89.25 = **$304.50**.
+**Example:** first hour free, $50/h for hours 2–3, $75/h from hour 4. A 5-hour wait is $0 + $50 + $50 + $75 + $75 = **$250**.
 {% endhint %}
 
 {% hint style="info" %}
@@ -175,5 +175,6 @@ The cost name is auto-generated from your selections but can be customised.
 ## Next Steps
 
 * [Costings](costings.md) — Configure pricing models and rates
+* [Cost Templates](costings/cost-templates.md) — Share rates and costs across aircraft
 * [Cost Simulator](cost-simulator.md) — Test how your costs affect quotes
 * [Cost Management](../quotes/cost-management.md) — Manage costs on individual quotes
