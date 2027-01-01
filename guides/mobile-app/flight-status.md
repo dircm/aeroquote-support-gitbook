@@ -10,13 +10,13 @@ Record flight departures and arrivals from the mobile app — either by confirmi
 
 ## How It Works
 
-AeroQuote integrates with flight tracking providers (FlightRadar24 and FlightAware) to automatically detect when your aircraft departs and arrives. When a flight event is detected:
+AeroQuote uses FlightAware to automatically detect when your aircraft departs and arrives. When a flight event is detected:
 
 1. All crew assigned to that flight leg receive a **push notification**
 2. Tapping the notification opens a **confirmation sheet** pre-filled with the detected time
 3. Crew can accept the time as-is or adjust it before confirming
 
-Crew-entered times override FlightAware and Flightradar24 for that flight, and are not overwritten by later tracking updates. Crew can also go back and edit a time they already entered on the same live booking leg.
+Crew-entered times override FlightAware for that flight, and are not overwritten by later tracking updates. Crew can also go back and edit a time they already entered on the same live booking leg.
 
 {% hint style="info" %}
 If a notification arrives while the app is open, the confirmation sheet appears automatically — no need to tap the notification.
@@ -63,7 +63,7 @@ If flight tracking doesn't detect a flight (e.g. remote airstrips, VFR flights w
 5. Tap **On Block** to record engine shutdown (optional), then **Confirm On Block**
 
 {% hint style="warning" %}
-Crew-entered times take priority over tracking data. Once you confirm a time, FlightAware and Flightradar24 will not overwrite it. You can still edit it yourself on the same live booking leg.
+Crew-entered times take priority over tracking data. Once you confirm a time, FlightAware will not overwrite it. You can still edit it yourself on the same live booking leg.
 {% endhint %}
 
 Recording **On Block** counts towards the aircraft's maintenance totals (if the aircraft has a baseline) and marks the flight's hours as confirmed. The office does not need to confirm those hours again in Flight Logs. Hours that are not confirmed this way are confirmed on the web only. See [Hours and the log book](../maintenance/hours-and-log-book.md).
@@ -120,8 +120,7 @@ Crew can manually update the estimated arrival time during a flight:
 
 The ETA source is shown on the dashboard hero card:
 
-* **External ETA** — Estimated by a flight tracking provider (e.g. FlightRadar24)
-* **FA ETA** — Estimated by FlightAware
+* **FlightAware ETA** — Estimated by FlightAware
 * **Crew ETA** — Manually set by crew via the app
 
 Crew-set ETAs take priority over automated tracking ETAs.

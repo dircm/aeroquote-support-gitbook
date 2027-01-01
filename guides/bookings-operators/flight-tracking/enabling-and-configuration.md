@@ -15,7 +15,7 @@ modules_all: [bookings, flight_tracking]
 The toggle is turned on automatically when you subscribe to Bookings in many cases. Operators on older accounts can ask support to verify `flight_tracking_enabled` if the toggle is missing.
 
 {% hint style="warning" %}
-Without a valid aircraft identifier (registration or flight number), AeroQuote cannot match your leg to FlightRadar24. Check the **Details** tab on each booking before departure day.
+Without a valid aircraft identifier (registration or flight number), AeroQuote cannot match your leg to FlightAware. Check the **Details** tab on each booking before departure day.
 {% endhint %}
 
 ---
@@ -35,7 +35,7 @@ These fields feed the same lookup order described in the [Flight Tracking overvi
 
 ## Per-aircraft opt-out
 
-On **Aircraft → Details**, the **FlightRadar24 Tracking** toggle disables automatic polling for that airframe. Sample aircraft created at signup often have this off by default.
+On **Aircraft → Details**, the **FlightAware Tracking** toggle turns automatic tracking off for that airframe. Sample aircraft created at signup often have this off by default.
 
 Use opt-out for:
 
@@ -43,7 +43,7 @@ Use opt-out for:
 * Test / placeholder fleet rows
 * When you rely entirely on crew mobile updates for that type
 
-Crew mobile updates still work when FR24 tracking is disabled on the aircraft.
+Crew mobile updates still work when **FlightAware Tracking** is disabled on the aircraft.
 
 ---
 
@@ -63,8 +63,8 @@ Crew mobile updates still work when FR24 tracking is disabled on the aircraft.
 
 Crew assigned to a leg receive:
 
-* **Visible** push notifications for FR24-detected **departure** and **arrival** (confirm or adjust in the app)
-* **Silent** background sync when block off or ETA updates from FR24 (app refreshes without a banner)
+* **Visible** push notifications for FlightAware-detected **departure** and **arrival** (confirm or adjust in the app)
+* **Silent** background sync when block off or ETA updates from FlightAware (app refreshes without a banner)
 
 See [Flight Status (Mobile)](../../mobile-app/flight-status.md) for the full crew workflow.
 
@@ -74,14 +74,13 @@ See [Flight Status (Mobile)](../../mobile-app/flight-status.md) for the full cre
 
 | Badge | Meaning |
 | --- | --- |
-| **FR24 tracking on** | Identifier valid and tracking enabled |
+| **AeroAPI tracking on** | Identifier valid and tracking enabled |
 | **Tracking off (account)** | Flight Tracking toggle disabled in Integrations |
-| **Tracking off (aircraft)** | `FlightRadar24 Tracking` disabled on the aircraft |
+| **Tracking off (aircraft)** | **FlightAware Tracking** disabled on the aircraft |
 | **Tracking off (invalid format)** | Registration or flight number fails validation |
-| **No FR24 history** | Identifier looks valid but FR24 has no recent flights for that tail — common for new registrations or remote operations |
 
 {% hint style="success" %}
-**Remote strips?** Pair FR24 where coverage exists with crew **Log Position** and manual departure/arrival on the mobile app. See [Automatic Detection](automatic-detection.md) for how AeroQuote recovers mid-leg coverage gaps.
+**Remote strips?** Pair FlightAware where coverage exists with crew **Log Position** and manual departure/arrival on the mobile app. See [Automatic Detection](automatic-detection.md) for how AeroQuote recovers mid-leg coverage gaps.
 {% endhint %}
 
 ---

@@ -100,16 +100,44 @@ Like daily charges, overnight charges are applied at the option level. A night i
 
 ## Ground Time
 
-Charged per hour that the aircraft is on the ground between flights. Use this when you want to recover costs for the aircraft waiting between sectors.
+Charged for the time the aircraft is on the ground between charter flights. Use this when you want to recover costs for the aircraft waiting between sectors.
 
 **Common uses:** aircraft standby charges, ground handling during turnarounds, opportunity cost
 
-**How it's calculated:** hourly rate × ground time (in hours) between consecutive flights
+A Ground Time charge can use one hourly rate, or **tiered waiting charges**.
 
-You can optionally set a **maximum charge** to cap the ground time cost. This is useful when you want to charge for short waits but not penalise long overnight stops.
+### Single hourly rate
+
+**How it's calculated:** hourly rate × ground time (in hours) between consecutive charter flights
+
+You can optionally set a **Maximum Charge (optional)** to cap the ground time cost. This is useful when you want to charge for short waits but not penalise long overnight stops.
+
+Existing single-rate Ground Time charges, including the optional maximum cap, work exactly as before.
+
+### Tiered waiting charges
+
+On the aircraft **Costings** tab, add or edit a Ground Time charge and turn on **Use tiered waiting charges**. Then add, edit or remove tiers. Each tier has:
+
+| Field | What to enter |
+| ----- | ------------- |
+| **From (hours)** | Hours from the start of the wait |
+| **To (hours)** | End of this tier. Leave blank on the last tier |
+| **Hourly rate** | Rate for the hours in this tier. A **$0** rate is free time |
+
+Use **Add tier** to add another row. The last tier stays open-ended, so a long wait keeps using that last hourly rate.
+
+Save is rejected if the tiers overlap, leave a gap, are out of order, or the last tier is closed.
+
+New quotes walk the tiers for each gap between charter flights. Quote and trip-builder lines show **Tiered rates**. On the aircraft cost list the charge is labelled **Tiered ground time**.
+
+If this aircraft is linked to others, the tiers copy with the charge.
+
+{% hint style="success" %}
+**Example:** first hour free, $63/h for hours 2–3, $89.25/h from hour 4. A 5-hour wait is $0 + $63 + $63 + $89.25 + $89.25 = **$304.50**.
+{% endhint %}
 
 {% hint style="info" %}
-Ground time charges appear as separate rows in the itinerary between consecutive flights, making them easy to identify and adjust.
+Existing quotes and bookings are not repriced when you add or change tiers. Ground time charges appear as separate rows in the itinerary between consecutive flights, making them easy to identify and adjust.
 {% endhint %}
 
 ***

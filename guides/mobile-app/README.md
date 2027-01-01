@@ -16,7 +16,7 @@ Designed for **pilots, crew, and operations staff** who need quick access in the
 * **Bookings & Flights** — Browse all bookings, view flight legs with departure/arrival times, routes, and crew
 * **Passenger Management** — View contact details, edit weights, add and remove passengers on flights
 * **Passenger Check-In** — Check in passengers and cargo via toggle or QR code scanner
-* **Flight Status** — Record **Off Block**, **Departure**, **Arrival** and **On Block**; adjust **ETD** and **ETA**; receive automatic notifications from Flightradar24 and FlightAware. Crew-entered times override tracking, and **On Block** marks hours as confirmed
+* **Flight Status** — Record **Off Block**, **Departure**, **Arrival** and **On Block**; adjust **ETD** and **ETA**; receive automatic notifications from FlightAware. Crew-entered times override tracking, and **On Block** marks hours as confirmed
 * **Log Position & Update ETA** — Report GPS position and update estimated arrival during flights
 * **Calendar Sync** — Sync flight schedules to your device calendar
 * **Booking Sharing** — Share the customer booking link

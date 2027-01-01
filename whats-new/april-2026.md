@@ -12,14 +12,14 @@ A brand new Bookings module takes your operations beyond quoting. Convert accept
 
 {% embed url="https://vimeo.com/1181068564?share=copy&fl=sv&fe=ci" %}
 
-### Automatic Flight Tracking (FlightRadar24)
+### Automatic Flight Tracking (FlightAware)
 
-AeroQuote detects departures and arrivals automatically using FlightRadar24 integration. No crew input needed — just assign an aircraft registration or flight number.
+AeroQuote detects departures and arrivals automatically using FlightAware. No crew input needed — just assign an aircraft registration or flight number.
 
 * **Departure detection** — Detects ground movement and takeoff automatically
 * **In-flight tracking** — Live position updates with altitude, speed, and ETA
 * **Arrival detection** — Records landing and saves the full flight track
-* **Source tracking** — Every status event shows its source (FlightRadar24, crew manual, GPS)
+* **Source tracking** — Every status event shows its source (FlightAware, crew manual, GPS)
 
 Enable Flight Tracking in **Settings → Integrations**. See [Booking Status](../guides/bookings-operators/booking-status.md) for the full guide.
 

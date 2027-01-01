@@ -21,7 +21,7 @@ Only **confirmed** hours count towards the aircraft totals and the [Run Out Repo
 
 ## What is still pending
 
-Hours from flight tracking (FlightAware or Flightradar24), and hours from flights you add on Flight Logs, stay pending until someone with aircraft edit permission confirms them on the web.
+Hours from flight tracking (FlightAware), and hours from flights you add on Flight Logs, stay pending until someone with aircraft edit permission confirms them on the web.
 
 * **Maintenance → Overview** shows an amber link, **N flights pending hours confirmation — review in Flight Logs**, when there are flights waiting
 * Flight Logs shows the same count, and an **Hours pending confirmation** badge on each flight

@@ -1,6 +1,7 @@
 # Default Units
 
 * **Default Currency** — set this under **Settings → Localization**, which now sits before Billing. This is the currency your quotes and flights will use. Quote costs in other currencies are converted to it when the price is calculated.
+* **Preferred airport code** — **Settings → Localization**. Choose **4-letter ICAO (e.g. YSSY, YSBK)** or **3-letter IATA (e.g. SYD, BWU)**. Australia and New Zealand trials start on ICAO.
 * **Default Payload Weight Unit** - This is your usual weight unit.
 * **Passenger Weight Presets** - You may add and edit as many Passenger weight presets as you like. Two sample presets were added to your account when you were set up.
 

@@ -24,6 +24,10 @@ Brand new to AeroQuote ? Start in our Getting Started section to learn how to ge
 [account-setup-guide.md](getting-started/account-setup-guide.md)
 {% endcontent-ref %}
 
+{% content-ref url="getting-started/trial-setup.md" %}
+[trial-setup.md](getting-started/trial-setup.md)
+{% endcontent-ref %}
+
 ## Overview
 
 AeroQuote, the air charter quote software built by aviation industry members to help air charter operators and brokers produce accurate and high-quality quotes and booking management for their customers quickly and conveniently. Generate professional quotes that exceed your customers' expectations.  Quickly convert accepted Quotes into Bookings to manage crew, passengers and cargo.

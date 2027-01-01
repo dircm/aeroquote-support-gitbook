@@ -1,11 +1,11 @@
 ---
-description: How AeroQuote detects block off, departure, in-flight position, arrival, and saved tracks via FlightRadar24.
+description: How AeroQuote detects block off, departure, in-flight position, arrival, and saved tracks via FlightAware.
 modules_all: [bookings, flight_tracking]
 ---
 
-# Automatic Detection (FlightRadar24)
+# Automatic Detection (FlightAware)
 
-When flight tracking is enabled, AeroQuote polls FlightRadar24 every **two minutes** for eligible legs. Detection runs in the background — no crew action required unless you want to confirm a pushed notification.
+When flight tracking is enabled, AeroQuote uses FlightAware alerts for block off, departure, ETA, arrival and on block, and updates the live position about every **two minutes** while a leg is airborne. Detection runs in the background — no crew action required unless you want to confirm a pushed notification.
 
 ---
 
@@ -24,12 +24,12 @@ flowchart LR
 | Event | How it is detected |
 | --- | --- |
 | **Block off** | Ground movement: speed above taxi threshold, low altitude, at or near departure airport |
-| **Departed** | Aircraft becomes airborne; takeoff time refined from FR24 flight summary when available |
+| **Departed** | Aircraft becomes airborne; takeoff time comes from the FlightAware alert when available |
 | **In-flight position** | Live lat/lng, altitude, speed, heading — stored every ~2 min while leg is in progress |
-| **ETA updates** | FR24 ETA written at roughly ⅓, ½, and ⅔ of planned leg duration |
-| **Arrived** | Near destination (geofence), or low/slow on approach, or aircraft disappears from feed late in the leg |
+| **ETA updates** | FlightAware ETA written as the flight progresses |
+| **Arrived** | Near destination, or FlightAware reports the landing, or the aircraft disappears from the feed late in the leg |
 | **Block on** | Estimated ~10 minutes after arrival if crew do not record it manually (background job) |
-| **Track saved** | Dense FR24 track fetched a few minutes after arrival — powers itinerary maps |
+| **Track saved** | FlightAware track fetched after arrival — powers itinerary maps |
 
 ---
 
@@ -37,15 +37,15 @@ flowchart LR
 
 AeroQuote starts looking for departures from shortly before scheduled time through several hours after — and continues watching **stalled rotation legs** (multi-leg bookings in Ground Time) for up to **two days** after a leg's scheduled departure.
 
-Legs whose departure was **inferred** from the schedule stay in this watch too — if FR24 later detects the aircraft, the estimated time is replaced with the **real takeoff time** from the flight record.
+Legs whose departure was **inferred** from the schedule stay in this watch too — if FlightAware later detects the aircraft, the estimated time is replaced with the **real takeoff time** from the flight record.
 
 ### Mid-leg coverage recovery
 
-In remote areas ADS-B coverage often **starts mid-route**. When FR24 first shows an aircraft clearly **between** the leg's departure and arrival airports (but not at the gate), AeroQuote:
+In remote areas ADS-B coverage often **starts mid-route**. When FlightAware first shows an aircraft clearly **between** the leg's departure and arrival airports (but not at the gate), AeroQuote:
 
 1. Stores the live position
 2. Estimates the departure time from progress along the route
-3. Records **Departed** with source **FlightRadar24**
+3. Records **Departed** with source **FlightAware**
 
 This prevents a leg from staying blank when the aircraft departed but was never seen on the ground at the origin.
 
@@ -64,10 +64,10 @@ Opening the [Flights Dashboard](../../dashboard/bookings-dashboard.md) signals t
 
 ## Arrival when coverage drops
 
-If the aircraft vanishes from FR24 late in the leg (common approaching remote strips), AeroQuote may record arrival when:
+If the aircraft vanishes from FlightAware late in the leg (common approaching remote strips), AeroQuote may record arrival when:
 
 * The feed has no position for several consecutive polls **after** most of the planned duration has elapsed, **and**
-* Earlier FR24 positions exist on that leg
+* Earlier FlightAware positions exist on that leg
 
 The arrival time defaults to the last known position timestamp.
 
@@ -79,16 +79,16 @@ The arrival time defaults to the last known position timestamp.
 | --- | --- |
 | **Departure** | Visible push — crew confirm or adjust |
 | **Arrival** | Visible push — crew confirm or adjust |
-| **Block off (FR24)** | Silent sync — app refreshes |
-| **ETA update (FR24)** | Silent sync — app refreshes |
+| **Block off (FlightAware)** | Silent sync — app refreshes |
+| **ETA update (FlightAware)** | Silent sync — app refreshes |
 
-Crew-confirmed times from the app **lock** that milestone — later FR24 updates will not overwrite them.
+Crew-confirmed times from the app **lock** that milestone — later FlightAware updates will not overwrite them.
 
 ---
 
 ## Saved flight tracks
 
-After FR24 arrival detection, AeroQuote fetches the complete track (retries if FR24 has not finished processing). When saved:
+After FlightAware arrival detection, AeroQuote fetches the complete track (retries if FlightAware has not finished processing). When saved:
 
 * **Track Saved** badge appears on the Status tab
 * Itinerary and dashboard maps show the **actual path flown**
@@ -100,9 +100,9 @@ Straight-line planned routes are replaced on list views once `track_saved` is se
 
 ## Estimated positions (scheduled flights)
 
-On **scheduled routes** with **Auto run departures** enabled, AeroQuote can draw a simulated straight-line track between airports when FR24 has not reported a position in the last few minutes. These points are labelled **(estimated)** on the Flight Board and dashboard.
+On **scheduled routes** with **Auto run departures** enabled, AeroQuote can draw a simulated straight-line track between airports when FlightAware has not reported a position in the last few minutes. These points are labelled **(estimated)** on the Flight Board and dashboard.
 
-Charter bookings do not use auto-run simulation; they rely on FR24, crew GPS/manual updates, or [inferred milestones](multi-leg-rotations.md) when a rotation stalls.
+Charter bookings do not use auto-run simulation; they rely on FlightAware, crew GPS/manual updates, or [inferred milestones](multi-leg-rotations.md) when a rotation stalls.
 
 ---
 

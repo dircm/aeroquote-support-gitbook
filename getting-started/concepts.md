@@ -142,7 +142,7 @@ The **online booking view** is the customer-facing page for a confirmed booking.
 
 #### Flight Tracking
 
-**Flight Tracking** connects flights to live aircraft data (primarily FlightRadar24 or FlightAware). Departures, arrivals, ETAs, and flight paths can update automatically; crew can confirm or override times from the mobile app. Tracking requires the Flights module and the Flight Tracking toggle under Settings → Integrations.
+**Flight Tracking** connects flights to live aircraft data from FlightAware. Departures, arrivals, ETAs, and flight paths can update automatically; crew can confirm or override times from the mobile app. Tracking requires the Flights module and the Flight Tracking toggle under Settings → Integrations.
 
 **Guides:** [Flight Tracking](../guides/bookings-operators/flight-tracking/README.md) · [Integrations](../guides/settings/integrations.md)
 

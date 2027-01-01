@@ -1,6 +1,6 @@
 ---
 description: >-
-  Live flight tracking for bookings — automatic detection via FlightRadar24,
+  Live flight tracking for bookings — automatic detection via FlightAware,
   crew mobile updates, maps, and multi-leg rotation handling.
 modules_all: [bookings, flight_tracking]
 ---
@@ -31,15 +31,15 @@ Flight tracking requires the **Flights** module (or **Scheduled Flights** / **To
 
 ## How tracking identifies your flight
 
-For each flight leg, AeroQuote looks up the aircraft on FlightRadar24 using, in order:
+For each flight leg, AeroQuote looks up the aircraft on FlightAware using, in order:
 
 1. **Assigned registration** on the booking (if set — overrides the aircraft record)
 2. **Aircraft registration** from your fleet
 3. **Flight number** on the leg (if no valid registration)
 
-Invalid or placeholder values (e.g. `TBA`, `SAMPLE`) are ignored. Individual aircraft can opt out via **FlightRadar24 Tracking** on the aircraft record.
+Invalid or placeholder values (e.g. `TBA`, `SAMPLE`) are ignored. Individual aircraft can opt out via **FlightAware Tracking** on the aircraft record.
 
-The booking **Details** tab shows a readiness badge per aircraft: tracking on, off (account/aircraft), invalid format, or no recent FR24 history.
+The booking **Details** tab shows a readiness badge per aircraft: **AeroAPI tracking on**, tracking off (account or aircraft), or invalid format.
 
 ***
 
@@ -50,12 +50,12 @@ Every milestone records **where the time came from**:
 | Source            | Typical origin                                                                                                              |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | **App (Manual)**  | Crew confirmed in the mobile app                                                                                            |
-| **FlightRadar24** | Automatic ADS-B detection                                                                                                   |
+| **FlightAware**   | Automatic tracking detection                                                                                                |
 | **App (GPS)**     | Mobile geofence / speed detection                                                                                           |
-| **Inferred**      | System filled a gap on a stalled rotation (schedule-based, only when FR24 or crew evidence exists elsewhere on the booking) |
-| **Auto run**      | Scheduled-flight auto-run on published departures (timetable-driven; crew and FR24 take precedence)                         |
+| **Inferred**      | System filled a gap on a stalled rotation (schedule-based, only when FlightAware or crew evidence exists elsewhere on the booking) |
+| **Auto run**      | Scheduled-flight auto-run on published departures (timetable-driven; crew and FlightAware take precedence)                  |
 
-**Precedence:** crew manual → FlightRadar24 → GPS → inferred → auto run. Higher-trust sources are never overwritten by lower-trust ones.
+**Precedence:** crew manual → FlightAware → GPS → inferred → auto run. Higher-trust sources are never overwritten by lower-trust ones.
 
 Positions on the map may be labelled **(estimated)** when they come from **simulation** (scheduled auto-run gap-fill) or when milestone times use **inferred** / **auto run**.
 

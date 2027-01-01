@@ -124,7 +124,7 @@ Bookings that finished within the **last 2 hours**, then automatically removed. 
 
 ### Actual Flight Tracks
 
-When a flight completes, AeroQuote automatically fetches the complete flight track from FlightRadar24. This track data is used to:
+When a flight completes, AeroQuote automatically fetches the complete flight track from FlightAware. This track data is used to:
 
 * Show the **real path flown** on recently completed booking cards (as a static map thumbnail)
 * Replace the simple departure-to-arrival line in the **bookings list** with the actual route
@@ -132,7 +132,7 @@ When a flight completes, AeroQuote automatically fetches the complete flight tra
 
 ### Automatic Flight Tracking
 
-When flight tracking is enabled, AeroQuote automatically detects key flight events via **FlightRadar24**:
+When flight tracking is enabled, AeroQuote automatically detects key flight events via **FlightAware**:
 
 * **Off Block** — Detected when the aircraft begins taxiing (ground movement detected)
 * **Departure** — Detected when the aircraft becomes airborne
@@ -148,7 +148,7 @@ See the [Flight Tracking guide](../bookings-operators/flight-tracking/README.md)
 
 #### Disabling tracking per aircraft
 
-FlightRadar24 tracking can be disabled for individual aircraft from the **Aircraft Details** page using the **FlightRadar24 Tracking** toggle. Sample aircraft created during operator signup have tracking disabled by default.
+FlightAware tracking can be disabled for individual aircraft from the **Aircraft Details** page using the **FlightAware Tracking** toggle. Sample aircraft created during operator signup have tracking disabled by default.
 
 ### Auto-Refresh
 
