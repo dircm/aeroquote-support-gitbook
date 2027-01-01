@@ -96,3 +96,5 @@ Airport discounts take priority over brand discounts. This lets you set specific
 - Add brand discounts for your major fuel card programs
 - Add airport discounts at your home base and regular destinations
 - Check that discounts are applying correctly by reviewing quote cost breakdowns
+
+Fuel stops on email-request drafts use **Base fuel price**, **Fallback airport**, and **Airport fuel** overrides on **Settings → Account Settings** when fuel and payload profiles are on. See [Choosing a fuel stop for an email request](../requests/email-requests-fuel-stops.md).

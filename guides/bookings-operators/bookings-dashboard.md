@@ -91,7 +91,7 @@ Flight tracking must be enabled in **Settings > Integrations** for position data
 
 <figure><img src="../../.gitbook/assets/Booking Cards.png" alt=""><figcaption></figcaption></figure>
 
-To the right of the map, booking cards are displayed grouped by status:
+To the right of the map, booking cards are displayed grouped by status. Each leg shows the airport name on separate **Dep** and **Arr** lines. If an airport has no published name, the card uses the municipality, then the airport code.
 
 #### In-progress
 

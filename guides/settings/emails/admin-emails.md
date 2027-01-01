@@ -101,3 +101,11 @@ These emails relate to your AeroQuote account, subscription, and third-party int
 {% hint style="info" %}
 Widget enquiries are automatically created as requests in AeroQuote. The email is a notification that a new request is waiting for your review. See [Widgets](../../widgets/) for setup instructions.
 {% endhint %}
+
+***
+
+## Notification recipients
+
+**Settings → Notifications** and the recipient pickers follow each person's module access. A module hidden for that person is left out of their notification rows and cannot be chosen as a recipient for that module's alerts.
+
+See [Module access for each staff member](../staff-module-access.md).

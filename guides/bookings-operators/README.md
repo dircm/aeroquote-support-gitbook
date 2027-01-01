@@ -32,7 +32,7 @@ The Flights page shows all flights with:
 | **Type**      | Charter, repositioning, maintenance, or private. Training is not in the builder yet. A Flight Log can still be converted to a training flight. |
 | **Reference** | Flight code                 |
 | **Customer**  | Customer name (charter)     |
-| **Route**     | Origin → Destination        |
+| **Route**     | ICAO chain for every leg, for example **YSSY → YMML → YBBN** |
 | **Date**      | Flight date                 |
 | **Aircraft**  | Assigned aircraft           |
 | **Status**    | Current flight status       |

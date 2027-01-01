@@ -27,6 +27,8 @@ Flight tracking requires the **Flights** module (or **Scheduled Flights** / **To
 | **Crew overrides**                          | Mobile app — confirmed times always win over automation                       |
 | **Multi-leg rotations**                     | Ground Time status between legs; stalled-leg recovery when coverage is patchy |
 
+Ad-hoc flights automatically created from filed flight plans receive start and end times and expire, so they leave the dashboard.
+
 ***
 
 ## How tracking identifies your flight

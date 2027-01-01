@@ -60,8 +60,10 @@ Click **Save** to add the staff member.
 
 1. Find the staff member in the list
 2. Click the **Edit** button (pencil icon) on their row
-3. Update their details
+3. Update their details, roles, and **Modules** (**Inherit**, **Allow**, or **Hide**)
 4. Click **Save**
+
+See [Module access for each staff member](../settings/staff-module-access.md).
 
 ---
 
@@ -107,6 +109,7 @@ A staff member can exist without a user account (e.g., a pilot who doesn't need 
 ## Next Steps
 
 - [Invite staff](../invites/invite-staff.md) — Invite people to log in and manage pending invites
+- [Module access for each staff member](../settings/staff-module-access.md) — Inherit, Allow, or Hide modules for one person
 - [Booking Management](../bookings-operators/README.md) — Learn how to assign crew to flights
 - [Permissions](../settings/permissions.md) — Control user access levels
 - [Settings](../settings/README.md) — Configure your account

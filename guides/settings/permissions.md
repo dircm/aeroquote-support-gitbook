@@ -58,6 +58,58 @@ AeroQuote uses role-based permissions:
 Role names and permissions may vary based on your subscription plan. Contact support for custom role configurations.
 {% endhint %}
 
+The staff form only lets users grant or remove roles they are allowed to grant. Per-user module access is set on the same form. See [Module access for each staff member](staff-module-access.md).
+
+---
+
+## Page access
+
+These pages now check the same permission the sidebar already uses:
+
+| Page | Who can open it |
+| --- | --- |
+| **Aircraft** list | **Aircraft - View** (`aircraft.view`) |
+| **Contacts** | **Contacts - View** (`contacts.view`) |
+| **Flight Logs** | **Bookings - View**, **Bookings - View All**, or **Aircraft - View** |
+
+A user without the matching permission is refused, including on a direct link.
+
+---
+
+## FTL - Manage
+
+The **FTL - Manage** permission (`ftl.manage`) controls who can manage Fleet and Crew Limits: profiles, crew assignments, duty corrections, and reports. FTL has no separate view permission.
+
+See [Flight Time Limits](../ftl/README.md).
+
+---
+
+## Staff rostering
+
+When Staff rostering is enabled for your operator, these permissions apply. Each level is independent: **Rostering - Manage** and **Rostering - View** are granted separately.
+
+| Permission | What it allows |
+| --- | --- |
+| **Rostering - View** | View the full published roster |
+| **Rostering - Manage** | Edit roster drafts and publish or unpublish the roster |
+| **Rostering - Approve leave** | Approve or decline leave requests |
+| **Rostering - Settings** | Manage roster codes, leave types, staff groups, and roster settings |
+
+Available when enabled for your operator. Contact AeroQuote support to enable it.
+
+---
+
+## Message Center
+
+When Message Center is enabled for your operator, these permissions apply:
+
+| Permission | What it allows |
+| --- | --- |
+| **Message Center - Ops** | Use Message Center operations: conversations, crew messaging, and related inbox work |
+| **Message Center - Broadcast** | Send Message Center broadcasts to staff |
+
+Available when enabled for your operator. Contact AeroQuote support to enable it.
+
 ---
 
 ## Editing User Permissions

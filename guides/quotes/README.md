@@ -32,3 +32,5 @@ Need a printable full itinerary from an open quote? See [View or print the full 
 On an open quote, use [Add a Quote Option](add-a-quote-option.md) to add another aircraft (with optional auto-generated legs) or to delete a middle flight with optional route stitching.
 
 After you send a quote, you can track whether the customer opened the email and the quote link — see [Email Tracking](../settings/emails/email-tracking.md).
+
+The Quotes list shows each quote's route as an ICAO chain, for example **YSSY → YMML → YBBN**. When Email requests is enabled, **New from text / PDF** on this page creates a draft from pasted text or a PDF. Available when enabled for your operator. Contact AeroQuote support to enable it. See [Email requests](../requests/email-requests.md).

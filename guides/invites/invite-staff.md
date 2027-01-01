@@ -13,7 +13,8 @@ Staff invites give someone a login to your AeroQuote account. They choose their 
 1. From the sidebar, open **Staff**
 2. Click **Invite staff member**
 3. Enter their name and email, and choose their roles. You can only give roles whose permissions you have yourself
-4. Click **Send invite**
+4. Optionally set **Modules** to **Inherit**, **Allow**, or **Hide**. Those choices are stored on the invite and applied when they accept
+5. Click **Send invite**
 
 They'll get an email to choose their own password. The invite lasts 7 days.
 
@@ -50,4 +51,4 @@ You can have up to **25** pending staff invites on a paid plan, or **6** during 
 
 ***
 
-See also [Staff](../staff/README.md), [Permissions](../settings/permissions.md) and [Blocked emails](blocked-emails.md).
+See also [Staff](../staff/README.md), [Permissions](../settings/permissions.md), [Module access for each staff member](../settings/staff-module-access.md) and [Blocked emails](blocked-emails.md).

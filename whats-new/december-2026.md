@@ -1,11 +1,22 @@
 ---
 description: >-
-  Customers can download quote documents, book an aircraft out, automatic cost
-  and price updates on flights, customer follow-up emails, and the Maintenance
-  guides.
+  Late-December web and operations releases, plus quote document downloads,
+  aircraft book outs, automatic flight cost updates, customer emails, and the
+  Maintenance guides.
 ---
 
 # December 2026
+
+## Late December: quoting, access, and the web refresh
+
+These web and operations updates are live:
+
+* **Email requests** reads charter requests from email, pasted text, or a PDF and holds draft quotes for review. Available when enabled for your operator. Contact AeroQuote support to enable it. See [Email requests](../guides/requests/email-requests.md).
+* **Fuel stops** on those drafts let a reviewer choose a ranked stop, with a map and manual search, when a sector cannot be flown as planned. See [Choosing a fuel stop for an email request](../guides/requests/email-requests-fuel-stops.md).
+* **Per-user module access** on the staff form uses **Inherit**, **Allow**, and **Hide**. The operator-level module switch stays the upper limit. See [Module access for each staff member](../guides/settings/staff-module-access.md).
+* **Staff rostering** and **Message Center** are available when enabled for your operator. Contact AeroQuote support to enable them.
+* The web app has a visual refresh across quoting and operations screens.
+* Quote and flight lists show ICAO route chains. Flights Dashboard cards show airport names on separate **Dep** and **Arr** lines, falling back to the municipality or the code. See [Quotes](../guides/quotes/README.md), [Flights](../guides/bookings-operators/README.md) and [Flights Dashboard](../guides/bookings-operators/bookings-dashboard.md).
 
 ## Customers can download your quote documents
 
