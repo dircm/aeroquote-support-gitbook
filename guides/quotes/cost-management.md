@@ -312,9 +312,10 @@ Ground time charges represent the cost of the aircraft waiting on the ground bet
 
 ### How Ground Time is Calculated
 
-1. AeroQuote calculates the time gap between one flight's arrival and the next flight's departure
-2. The ground time hourly rate is looked up from the aircraft's sector charges
-3. The charge is calculated: **hourly rate x (ground time minutes / 60)**
+1. AeroQuote calculates the time gap between one charter flight's arrival and the next charter flight's departure
+2. The ground time charge is looked up from the aircraft's sector charges
+3. A single-rate charge is **hourly rate x (ground time minutes / 60)**. A tiered charge walks the waiting-charge tiers for that gap. See [Cost Types](../aircraft/cost-types.md#ground-time)
+4. Quote and trip-builder lines show **Tiered rates** when the charge uses tiers
 
 ### Setting Up Ground Time Rates
 
@@ -323,7 +324,7 @@ To configure ground time charging for an aircraft:
 1. Go to **Aircraft** from the sidebar
 2. Click on an aircraft
 3. Navigate to the **Costings** tab
-4. Add a **Ground Time** sector charge with an hourly rate
+4. Add a **Ground Time** sector charge with an hourly rate, or turn on **Use tiered waiting charges**
 
 {% hint style="info" %}
 If no ground time rate is configured for an aircraft, no ground time charges will appear.

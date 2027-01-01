@@ -22,6 +22,7 @@
 ## Getting Started
 
 * [🏃‍♂️ Account Setup Guide](getting-started/account-setup-guide.md)
+* [Trial setup](getting-started/trial-setup.md)
 * [🤷‍♀️ Concepts](getting-started/concepts.md)
 * [✈️ Add Your First Aircraft](getting-started/add-your-first-aircraft.md)
 * [📝 Create Your First Quote](getting-started/create-your-first-quote.md)

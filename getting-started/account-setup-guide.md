@@ -8,6 +8,8 @@ coverY: 0
 
 Get your operator account ready for quoting and bookings.
 
+If you have just started a trial, see [Trial setup](trial-setup.md) for the country defaults, sample data and setup prompts AeroQuote adds for you.
+
 {% hint style="info" %}
 Have your business logo and customer terms & conditions handy — you'll add these during setup.
 {% endhint %}
@@ -37,7 +39,7 @@ Have your business logo and customer terms & conditions handy — you'll add the
 
 1. Open **Settings → Integrations**
 2. Connect **Square**, **Xero**, or **QuickBooks** if you plan to invoice through AeroQuote
-3. Configure **FlightRadar24** or other tracking integrations for bookings
+3. Turn on **Flight Tracking** if you use Flights
 
 ## Step 5: Add your fleet
 

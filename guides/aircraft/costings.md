@@ -112,7 +112,7 @@ How the charges are applied:
 * Each charge appears as its own explanation line in the quote, so you can see exactly what has been added
 
 {% hint style="info" %}
-**Not available on all airports.** Coverage currently includes airports in **Australia** and the **United Kingdom**, and we're adding more. Costs are checked and updated monthly.
+**Not available on all airports.** Coverage includes airports in **Australia**, **New Zealand**, the **United Kingdom** (including Heathrow), **Germany** (Berlin, including the passenger tax), **Portugal**, **France** (including Cannes's passenger fee), **Canada** and **Greece**. NAV CANADA, CATSA and US FAA passenger charges are not included. Costs are checked and updated monthly.
 {% endhint %}
 
 ### Default airport arrival and departure charges

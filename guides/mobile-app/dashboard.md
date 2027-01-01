@@ -13,7 +13,7 @@ The card at the top shows your **next upcoming booking - or flight**:
 * **Booking Code** — Quick reference to the booking
 * **Aircraft registration** and **leg/passenger count**
 
-When a flight is in progress, the card switches to **"In Progress"** mode and shows the estimated arrival countdown. The ETA source is labelled (e.g. "External ETA", "FA ETA", or "Crew ETA") so you know where the estimate comes from.
+When a flight is in progress, the card switches to **"In Progress"** mode and shows the estimated arrival countdown. The ETA source is labelled (for example **FlightAware ETA** or **Crew ETA**) so you know where the estimate comes from.
 
 Completed, cancelled, and expired bookings are automatically excluded from the hero card.
 

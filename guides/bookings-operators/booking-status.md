@@ -5,7 +5,7 @@ modules: [bookings]
 
 # 📊 Flight Status
 
-The Status tab tracks each flight through its lifecycle — from block off to block on. Status updates can come from crew via the mobile app, or automatically from FlightRadar24 integration.
+The Status tab tracks each flight through its lifecycle — from block off to block on. Status updates can come from crew via the mobile app, or automatically from FlightAware.
 
 ***
 
@@ -54,10 +54,10 @@ Every status event is tagged with its source, so you always know how it was reco
 
 | Source            | Description                                                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| **FlightRadar24** | Automatically detected by flight tracking                                                                                   |
+| **FlightAware**   | Automatically detected by flight tracking                                                                                   |
 | **App (Manual)**  | Crew confirmed via the mobile app                                                                                           |
 | **App (GPS)**     | Detected by GPS on the crew's device                                                                                        |
-| **Inferred**      | Schedule-based fill on stalled rotations (only when FR24 or crew evidence exists on the booking) — shown as **(estimated)** |
+| **Inferred**      | Schedule-based fill on stalled rotations (only when FlightAware or crew evidence exists on the booking) — shown as **(estimated)** |
 | **Auto run**      | Timetable-driven scheduled departures — shown as **(estimated)**                                                            |
 
 {% hint style="info" %}
@@ -68,7 +68,7 @@ Every status event is tagged with its source, so you always know how it was reco
 
 ## Automatic Flight Tracking
 
-When Flight Tracking is enabled in **Settings → Integrations**, AeroQuote automatically detects flight events using FlightRadar24:
+When Flight Tracking is enabled in **Settings → Integrations**, AeroQuote automatically detects flight events using FlightAware:
 
 ### Departure Detection
 
@@ -125,7 +125,7 @@ Every status change is recorded with:
 
 * What changed
 * When it changed
-* The source (FlightRadar24, crew app, etc.)
+* The source (FlightAware, crew app, etc.)
 * The timestamp of the event
 
 View the full audit trail in the [Amendments](amendments.md) section.
@@ -135,7 +135,7 @@ View the full audit trail in the [Amendments](amendments.md) section.
 ## Tips
 
 {% hint style="success" %}
-**Enable Flight Tracking** — Automatic status updates via FlightRadar24 mean less manual work and more accurate records. Enable it in Settings → Integrations.
+**Enable Flight Tracking** — Automatic status updates via FlightAware mean less manual work and more accurate records. Enable it in Settings → Integrations.
 {% endhint %}
 
 * Assign aircraft registrations or flight numbers on bookings so flight tracking can identify your flights
@@ -146,7 +146,7 @@ View the full audit trail in the [Amendments](amendments.md) section.
 
 ## Next Steps
 
-* [Flight Tracking](flight-tracking/) — Full guide: configuration, FR24 detection, multi-leg inference, completion vs expiry
+* [Flight Tracking](flight-tracking/) — Full guide: configuration, FlightAware detection, multi-leg inference, completion vs expiry
 * [Flights Dashboard](bookings-dashboard.md) — Live ops map
 * [Amendments](amendments.md) — View full change history
 * [Sending Confirmations](sending-confirmations.md) — Customer communications and completion emails
