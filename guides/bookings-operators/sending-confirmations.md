@@ -143,12 +143,14 @@ The "Last sent" timestamp beneath each button shows when that communication was 
 
 ## Automatic Booking Completion Email
 
-When a booking is fully completed and all block times have been recorded, AeroQuote **automatically sends a completion summary email** to:
+When the flight summary is confirmed, AeroQuote sends a completion summary email to:
 
-* The **operator** — full flight summary with planned vs actual duration analysis
-* All **assigned crew members** — flight summary without cost analysis
+* The **operator**
+* All **assigned crew members**
 
-This email is sent approximately **2 hours after the final flight arrives** (allowing time for block times and flight track data to be finalised).
+The email is sent after the flight summary is confirmed. If the summary is reopened and confirmed again, the email is sent again. Scheduled bookings stay out of this email.
+
+See [Flight summary after a completed flight](flight-summary.md).
 
 ### What's included
 
@@ -160,20 +162,14 @@ Each flight in the booking shows:
 | **Departed**         | Takeoff time                                                                      |
 | **Arrived**          | Landing time                                                                      |
 | **Block On**         | Time the aircraft reached the gate/parking                                        |
-| **Actual Duration**  | Total flight time (departed to arrived)                                           |
-| **Flight Track Map** | Static map showing the actual path flown (when flight tracking data is available) |
+| **Block time**       | Block off to block on                                                             |
+| **Flight time**      | Departed to arrived                                                               |
+| **Landings**         | Landings recorded for that leg                                                    |
 
-### Operator-only: Duration Variance
-
-The operator version includes a **planned vs actual duration** comparison for each flight:
-
-* **Green** — Actual duration was shorter than planned
-* **Red** — Actual duration was longer than planned
-
-This helps identify flights that consistently run over or under estimated durations, informing future quoting accuracy.
+The email also shows Hobbs for each aircraft, booking totals, who confirmed the summary, and a link to the booking.
 
 {% hint style="info" %}
-The completion email is fully automatic — no manual action is required. It fires after the system confirms all block times are recorded, either from flight tracking or from the 2-hour fallback timer.
+Confirming the flight summary sends the completion email. Reopening the summary and confirming it again resends the email.
 {% endhint %}
 
 ***
@@ -183,7 +179,7 @@ The completion email is fully automatic — no manual action is required. It fir
 * Send the customer confirmation as soon as the booking is created
 * Use **Customer Booking Notes** for payment terms, meeting points, or any message specific to this booking
 * Toggle **Detailed View** on when you want customers to see their passenger list and any amendments
-* The completion email handles post-flight communication automatically — no action needed
+* Confirm the flight summary after a completed booking so the completion email is sent
 
 ***
 

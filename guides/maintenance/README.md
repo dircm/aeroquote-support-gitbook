@@ -30,6 +30,8 @@ The **Maintenance** menu shows only the pages your role can open:
 | **Aircraft** | Charter aircraft and maintenance-only aircraft in one list |
 | **Defects** | Raise, defer, rectify and close defects |
 | **Tech Log** | Tech log pages, uplifts and acceptances from the Crew app, and **Record release** |
+| **Tech log entries** | Crew tech log entries: start, submit, office close, discard, amend and PDF. See [Crew tech log entries](crew-tech-log-entries.md) |
+| **Trend** | Trend charts, limits and alerts. See [Trend readings](trend-readings.md) |
 | **MEL / CDL** | The aircraft's MEL and CDL library |
 | **Hours & Log Book** | Reconcile hours and export the log book |
 | **Schedule templates** | Build a schedule, publish it, and apply it to aircraft |
@@ -87,7 +89,11 @@ Crew who do not have aircraft edit, **Maintenance - View**, **Maintenance - View
 
 Sign-off, void, confirming hours, and defer, rectify and close stay on the web. A sign-off is not a certificate of release to service.
 
-See [Maintenance in the Crew app](../mobile-app/maintenance.md).
+See [Maintenance in the Crew app](../mobile-app/maintenance.md), [Crew tech log entries](crew-tech-log-entries.md) and [Trend readings](trend-readings.md).
+
+{% hint style="warning" %}
+Defects must also be endorsed on the paper maintenance release.
+{% endhint %}
 
 ***
 
@@ -104,6 +110,8 @@ Work orders, a labour clock, inventory, tool calibration, release documents, acc
 * [Signing off](sign-off.md) — sign off an item, or void a sign-off
 * [Hours and the log book](hours-and-log-book.md) — confirm hours, the hours meter, exports
 * [Tech Log](tech-log.md) — pages from the Crew app, and **Record release**
+* [Crew tech log entries](crew-tech-log-entries.md) — one aircraft, from **Start entry** to submit
+* [Trend readings](trend-readings.md) — engine and operational readings, charts and alerts
 * [Defects and MEL / CDL](defects-and-mel.md) — raise, defer, rectify and close
 * [Schedule templates](schedule-templates.md) — publish a schedule and apply it
 * [Record history and the transfer pack](record-history.md) — the audit trail, files and handover

@@ -68,9 +68,9 @@ The booking link can be sent as a **Basic View** (itinerary only) or **Detailed 
 
 |             |                                                                                                                                                                                                                              |
 | ----------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Trigger** | Automatic — sent approximately 2 hours after the final flight in a booking arrives                                                                                                                                           |
+| **Trigger** | Sent after the flight summary is confirmed. Resent if the summary is reopened and confirmed again                                                                                                                            |
 | **Sent to** | All crew members assigned to the booking                                                                                                                                                                                     |
-| **Content** | Booking code, flight summary for each leg (block off, departed, arrived, block on, actual duration), flight track maps where available, and a link to the crew booking view. Does **not** include cost or variance analysis. |
+| **Content** | Booking code, who confirmed the summary, Hobbs for each aircraft, and the four times for each leg (block off, departed, arrived, block on), with a link to the crew booking view. Does **not** include cost or variance analysis. |
 
 ***
 
@@ -108,17 +108,12 @@ The booking link can be sent as a **Basic View** (itinerary only) or **Detailed 
 
 |             |                                                                                                                                                                                                                                                                      |
 | ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Trigger** | Automatic — sent approximately 2 hours after the final flight in a booking arrives                                                                                                                                                                                   |
+| **Trigger** | Sent after the flight summary is confirmed. Resent if the summary is reopened and confirmed again                                                                                                                                                                    |
 | **Sent to** | Operator                                                                                                                                                                                                                                                             |
-| **Content** | Booking code, flight summary for each leg (block off, departed, arrived, block on, actual duration), flight track maps where available, and a **planned vs actual variance analysis** for departure times and flight durations. Includes a link to view the booking. |
-
-The variance analysis uses colour coding:
-
-* **Green** — variance is within 15% of planned
-* **Red** — variance exceeds 15% of planned
+| **Content** | Booking code, who confirmed the summary, Hobbs for each aircraft, the four times for each leg (block off, departed, arrived, block on), booking totals, and a link to view the booking. |
 
 {% hint style="info" %}
-The completion email is fully automatic. It is sent after the system confirms all block times are recorded — either from flight tracking data or from the 2-hour fallback timer. No manual action is required. See [Sending Confirmations](../../bookings-operators/sending-confirmations.md#automatic-booking-completion-email) for more details.
+The completion email is sent after the flight summary is confirmed. If the summary is reopened and confirmed again, the email is sent again. Scheduled bookings stay out of this email. See [Flight summary after a completed flight](../../bookings-operators/flight-summary.md) and [Sending Confirmations](../../bookings-operators/sending-confirmations.md#automatic-booking-completion-email).
 {% endhint %}
 
 ### Booking Expiry Warning

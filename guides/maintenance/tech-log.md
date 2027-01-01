@@ -9,6 +9,8 @@ modules: [maintenance]
 
 **Maintenance → Tech Log** shows tech log pages, uplifts and acceptances that crew record in the AeroQuote Crew app. Sector times, landings and cycles come from the flight leg.
 
+This page is the per-leg maintenance Tech Log. It is a different record from a [crew tech log entry](crew-tech-log-entries.md), which runs from **Start entry** until the pilot submits it. Trend readings are a separate record again. See [Trend readings](trend-readings.md).
+
 Choose the aircraft, then a period: **7 days**, **30 days**, **90 days** or **12 months**.
 
 {% hint style="warning" %}
@@ -76,4 +78,8 @@ The release is a signed record of what was entered in AeroQuote. It does not rep
 
 ***
 
-See also [Hours and the log book](hours-and-log-book.md), [Defects and MEL / CDL](defects-and-mel.md), [Signing off](sign-off.md) and [Maintenance in the Crew app](../mobile-app/maintenance.md).
+{% hint style="warning" %}
+Defects must also be endorsed on the paper maintenance release.
+{% endhint %}
+
+See also [Crew tech log entries](crew-tech-log-entries.md), [Trend readings](trend-readings.md), [Hours and the log book](hours-and-log-book.md), [Defects and MEL / CDL](defects-and-mel.md), [Signing off](sign-off.md) and [Maintenance in the Crew app](../mobile-app/maintenance.md).
