@@ -5,6 +5,7 @@
 ## What's New
 
 * [What's New](whats-new/README.md)
+  * [January 2027](whats-new/january-2027.md)
   * [December 2026](whats-new/december-2026.md)
   * [November 2026](whats-new/november-2026.md)
   * [October 2026](whats-new/october-2026.md)

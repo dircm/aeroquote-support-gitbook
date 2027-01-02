@@ -1,66 +1,182 @@
 ---
 description: >-
-  Read booking stats, charts, and fleet utilisation on the Analytics page.
-modules: [bookings]
+  Use the Analytics hub: Overview, Quotes, Flights, Scheduled flights and
+  Tours, Email requests, and the Report library.
 ---
 
 # Understanding Analytics
 
-Use Analytics to review how your operation is performing over time — booking volumes, status mix, top routes, on-time performance, and fleet hours.
+Use **Analytics** to review how quoting, flights, scheduled flying, tours, and email requests are performing, and to open the specialist reports your role can already see.
 
-## Prerequisites
-
-* **Flights** module enabled
-* User role with manager-level booking access
+The hub is at `/operators/analytics`. You only see the tabs your modules and permissions allow.
 
 ***
 
-## Step 1: Open Analytics
+## Open Analytics
 
-1. Click **Analytics** in the sidebar (under Bookings)
-2. The page loads with the default **Last 30 days** period and **All Aircraft** selected
+1. Click **Analytics** in the sidebar, or
+2. On **Home**, click **View Analytics** under the 30-day cards
 
-## Step 2: Filter the data
+**View Analytics** and the sidebar item appear when you can open at least one tab. If you cannot open any tab, Analytics is hidden and a direct visit is refused.
 
-Use the controls in the page header:
+The page opens on the first tab you can use, in this order: **Overview**, **Quotes**, **Flights**, **Scheduled flights & Tours**, **Email requests**, **Report library**.
+
+***
+
+## Who can open each tab
+
+| Tab | You can open it when |
+| --- | --- |
+| **Overview** | You can view quotes, or you can view all flights |
+| **Quotes** | Quotes are on for the account and you have **quotes.view** |
+| **Flights** | The Flights (Bookings) module is on and you have **bookings.view-all** |
+| **Scheduled flights & Tours** | You can view Scheduled Flights, or you can view Tour Packages |
+| **Email requests** | Email requests is on for the account and you have **quotes.create** |
+| **Report library** | At least one specialist report in the library is available to you |
+
+A tab you cannot open is hidden. Opening that tab by its address is refused.
+
+***
+
+## Overview
+
+**Overview** covers the **last 30 days**.
+
+| Card | What it shows | Who sees it |
+| --- | --- | --- |
+| **Quotes Created** | Quotes created in the last 30 days. Click the card to open Quotes | Quote access |
+| **Quote Acceptances** | Quote acceptances recorded in the last 30 days | Quote access |
+| **Bookings Created** | Flights created in the last 30 days. Click the card to open Flights | Flight access (**bookings.view-all**) |
+
+Each card shows the count, a sparkline, and a change against the previous 30 days when that comparison can be calculated.
+
+***
+
+## Quotes
+
+**Quotes** repeats the quote and quote-email cards for the **last 30 days**:
+
+| Card | What it shows |
+| --- | --- |
+| **Quotes Created** | Quotes created in the period |
+| **Quote Acceptances** | Quote acceptances in the period |
+| **Quote Emails Sent** | Customer quote emails sent |
+| **Email Opens** | Quote emails that recorded an inbox open |
+| **Link Clicks** | Quote emails where the customer opened the quote link |
+
+**Email Opens** and **Link Clicks** come from [Email Tracking](../settings/emails/email-tracking.md). Opens can under-count when the recipient’s email app blocks images.
+
+***
+
+## Flights
+
+**Flights** keeps the booking and flight widgets.
+
+The header shows:
 
 | Control | Options |
-|---|---|
-| **Aircraft** | All Aircraft, or a single tail number |
-| **Period** | 7 / 30 / 90 days, 6 months, 12 months |
+| --- | --- |
+| **Aircraft** | **All Aircraft**, or one registration |
+| **Period** | Last 7 days, Last 30 days, Last 90 days, Last 6 months, Last 12 months |
 
-Filters apply to every widget on the page simultaneously.
+The default period is **Last 30 days**.
 
-## Step 3: Read the overview stats
+### Booking stats
 
-The top **Booking Stats** row summarises the selected period:
+The top row shows:
 
-* Total bookings and confirmed count
-* Revenue or hour totals (depending on your configuration)
-* Average load or utilisation indicators
+* **Total Bookings**, with a comparison to the previous period when that figure is available
+* **Completion Rate**
+* **Cancellation Rate**
+* **Flight Hours** and the number of flight legs
+* **Total Passengers**, with the average per booking
 
-## Step 4: Review on-time performance
+### Flight Performance
 
-The **On-Time Performance** widget compares scheduled vs actual departure times for tracked flights. Use it to spot systemic delays on specific routes or aircraft.
+The **Flight Performance** row compares scheduled and actual times for legs that have departed:
 
-## Step 5: Use the charts
+* **On-Time Departure** — share of departed legs within 15 minutes of the scheduled time
+* **Avg Departure Delay**
+* **Avg Block Time**, with taxi-out and taxi-in, when block times are recorded
+
+### Charts and tables
 
 | Widget | What it shows |
-|---|---|
-| **Booking Status** | Pie or bar breakdown of booking statuses in the period |
-| **Top Routes** | Most-flown city pairs by booking count |
-| **Bookings Over Time** | Trend line of booking volume |
-| **Fleet Utilisation** | Hours flown per aircraft |
-| **Flight Performance** | Block-time and distance trends |
+| --- | --- |
+| **Booking Status Breakdown** | Confirmed, In Progress, Completed, Cancelled, and Expired counts in the period |
+| **Top Routes** | Up to 10 routes by flight-leg count, with average duration and completed legs |
+| **Bookings Over Time** | Created, Completed, and Cancelled. Daily for 90 days or less; weekly for 6 or 12 months |
+| **Fleet Utilisation (Flight Hours)** | Flight hours and flight legs per aircraft |
+| **Flight Duration Accuracy** | Legs grouped by how far actual duration sat from planned duration, plus the 20 legs with the largest variance |
 
-Hover chart segments for exact values where supported.
+Hover a chart for exact values where the chart supports it.
 
-## Step 6: Drill into operations
+### Aircraft profit by month
 
-Analytics is a reporting view — to act on a booking, open **Flights** from the sidebar and search by code or route.
+When capital costs are on for the account and you can view aircraft fixed costs, **Flights** also shows **Aircraft profit by month**. Use the arrows to change month. The table starts on the previous month. Figures are ex-GST. A **Monthly report** link appears when you can open that report.
+
+Analytics is a reporting view. To work a flight, open **Flights** from the sidebar.
+
+{% hint style="info" %}
+Flight tracking and recorded times improve the on-time and duration figures. See [Flight Tracking](../bookings-operators/flight-tracking/README.md).
+{% endhint %}
 
 ***
 
-{% hint style="info" %}
-Flight tracking and block times improve OTP and performance charts. See [Flight Tracking](../bookings-operators/flight-tracking/README.md).
-{% endhint %}
+## Scheduled flights & Tours
+
+This tab covers the **last 30 days**. You see a card for each product you can view.
+
+* **Scheduled flights** — ticket count and paid ticket count, with **Sales** and **Reporting**
+* **Tours** — booking count and paid booking count, with **Tour sales**
+
+***
+
+## Email requests
+
+**Email requests** shows read-only figures for inbound quote requests. Use the period selector in the header (the same 7 / 30 / 90 day, 6 month, and 12 month options as Flights). The default is 30 days.
+
+The heading reads **Email requests · last N days**. **Open Email requests →** takes you to the Email requests queue.
+
+Tiles:
+
+| Tile | What it shows |
+| --- | --- |
+| **Received (N days)** | Requests received in the selected period |
+| **Needs review** | Drafts waiting for review |
+| **Reviewed** | Drafts marked reviewed |
+| **Needs attention** | Requests that need attention or failed |
+| **Email → draft (median)** | Median minutes from receipt to a ready draft |
+| **Draft → reviewed (median)** | Median minutes from draft creation to review |
+
+**Requests by week** charts Received, Reviewed, and Sent. **Replies** lists quote replies sent, auto-sent replies at the confidence minimum, holding replies, skipped replies with no requester email, and pasted text or PDF requests.
+
+***
+
+## Report library
+
+**Report library** lists specialist reports you can already open. Each card keeps that report’s own access rules.
+
+| Report | What it covers |
+| --- | --- |
+| **Scheduled Flights reporting** | Capacity, revenue, reliability and punctuality |
+| **Scheduled Flights sales** | Top routes and recent ticket sales |
+| **Tour sales** | Tour bookings, passengers and revenue |
+| **Flight logs** | FlightAware recorded flights |
+| **Monthly report** | Internal monthly business report |
+| **Fixed costs** | Aircraft capital and fixed costs |
+| **Run Out Report** | Remaining hours, days and cycles |
+| **Fleet Hours** | Time in service, landings and cycles |
+| **Trend** | Aircraft trend readings and alerts |
+| **Flight and duty summary** | Crew flight and duty time compliance |
+
+You only see the cards that apply to your modules and permissions.
+
+***
+
+## Related guides
+
+* [Dashboard](../dashboard/README.md) — Home 30-day cards and **View Analytics**
+* [Email Tracking](../settings/emails/email-tracking.md) — quote email opens and link clicks
+* [Modules](../settings/modules.md) — Flights and other paid modules
+* [Flight Tracking](../bookings-operators/flight-tracking/README.md) — recorded times used on the Flights tab

@@ -6,6 +6,10 @@ description: The latest features and improvements in AeroQuote.
 
 Stay up to date with the latest features, improvements, and changes in AeroQuote.
 
+{% content-ref url="january-2027.md" %}
+[january-2027.md](january-2027.md)
+{% endcontent-ref %}
+
 {% content-ref url="december-2026.md" %}
 [december-2026.md](december-2026.md)
 {% endcontent-ref %}

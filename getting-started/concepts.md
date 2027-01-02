@@ -25,7 +25,7 @@ Common modules you will meet by name:
 
 | Module | What it unlocks (conceptually) |
 | --- | --- |
-| **Bookings Module** | Shown in the sidebar as **Flights**. Crew, passengers, flight tracking, and analytics (paid) |
+| **Bookings Module** | Shown in the sidebar as **Flights**. Crew, passengers, flight tracking, and the Flights tab on Analytics (paid) |
 | **Request for Quote (RFQ)** | Broker-style bulk RFQs to external operators (free; often included on broker plans) |
 | **Scheduled Flights (RPT)** | Seat-selling on published routes and a public storefront (paid; depends on Flights) |
 | **FTL / Crew Limits** | Flight- and duty-time compliance tracking for crew (enabled separately when available) |
@@ -182,7 +182,7 @@ A **Request for Quote (RFQ)** is the message (and tracking workflow) you send to
 
 ## Analytics
 
-**Analytics** (under Flights) summarises operational performance over a period you choose — flight volumes, status mix, top routes, on-time performance, and fleet utilisation. It requires the Flights module and appropriate permissions.
+**Analytics** is the operator reporting hub. Open it from the sidebar, or from **View Analytics** on Home. Tabs cover Overview, Quotes, Flights, Scheduled flights and Tours, Email requests, and the Report library. You only see the tabs your modules and permissions allow. The Flights tab needs the Flights module and **bookings.view-all**.
 
 **Guide:** [Understanding Analytics](../guides/analytics/understanding-analytics.md)
 

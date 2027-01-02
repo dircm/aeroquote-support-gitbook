@@ -10,12 +10,27 @@ Your command center for daily operations.
 
 - **Calendar View** — See all quotes and bookings at a glance with color-coded status indicators
 - **Fleet Timeline** — Visual timeline showing aircraft availability and scheduled flights
-- **Quick Stats** — Active requests, quotes, and bookings counts
+- **Quick Stats** — 30-day quote, booking, and quote-email cards
+- **View Analytics** — Opens the Analytics hub when you can use at least one of its tabs
 - **AI Co-Worker** — Ask questions, look up your data, and act from chat
 
 {% hint style="info" %}
 The Dashboard gives you instant visibility into your entire operation without clicking through multiple screens.
 {% endhint %}
+
+---
+
+## 📈 Analytics
+
+Review quoting, flights, and related reports in one hub.
+
+- **Overview and Quotes** — 30-day quote, acceptance, booking, and quote-email cards
+- **Flights** — Booking stats, on-time figures, routes, utilisation, and duration accuracy
+- **Scheduled flights & Tours** — Ticket and tour booking counts for the last 30 days
+- **Email requests** — Inbound request volumes, review times, and replies
+- **Report library** — Links to specialist reports your role can already open
+
+See [Understanding Analytics](../guides/analytics/understanding-analytics.md).
 
 ---
 
