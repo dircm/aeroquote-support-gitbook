@@ -182,7 +182,7 @@ A **Request for Quote (RFQ)** is the message (and tracking workflow) you send to
 
 ## Analytics
 
-**Analytics** is the operator reporting hub. Open it from the sidebar, or from **View Analytics** on Home. Tabs cover Overview, Quotes, Flights, Scheduled flights and Tours, Email requests, and the Report library. You only see the tabs your modules and permissions allow. The Flights tab needs the Flights module and **bookings.view-all**.
+**Analytics** is the operator reporting hub. Open it from the sidebar, or from **View Analytics** on Home. The hub shows each tab according to your modules and permissions: Overview, Quotes, Flights, Scheduled flights and Tours, and the Report library. The **Email requests** tab only appears when email-to-quote is enabled for your account. The Flights tab needs the Flights module and **bookings.view-all**.
 
 **Guide:** [Understanding Analytics](../guides/analytics/understanding-analytics.md)
 

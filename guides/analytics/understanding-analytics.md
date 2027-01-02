@@ -1,14 +1,14 @@
 ---
 description: >-
   Use the Analytics hub: Overview, Quotes, Flights, Scheduled flights and
-  Tours, Email requests, and the Report library.
+  Tours, Email requests when enabled, and the Report library.
 ---
 
 # Understanding Analytics
 
-Use **Analytics** to review how quoting, flights, scheduled flying, tours, and email requests are performing, and to open the specialist reports your role can already see.
+Use **Analytics** to review how quoting, flights, scheduled flying, and tours are performing, and to open the specialist reports your role can already see.
 
-The hub is at `/operators/analytics`. You only see the tabs your modules and permissions allow.
+The hub is at `/operators/analytics`. It shows each tab according to your modules and permissions.
 
 ***
 
@@ -17,24 +17,28 @@ The hub is at `/operators/analytics`. You only see the tabs your modules and per
 1. Click **Analytics** in the sidebar, or
 2. On **Home**, click **View Analytics** under the 30-day cards
 
-**View Analytics** and the sidebar item appear when you can open at least one tab. If you cannot open any tab, Analytics is hidden and a direct visit is refused.
+**View Analytics** and the sidebar item appear when you can open at least one tab. With no available tab, Analytics stays hidden and a direct visit is refused.
 
-The page opens on the first tab you can use, in this order: **Overview**, **Quotes**, **Flights**, **Scheduled flights & Tours**, **Email requests**, **Report library**.
+The page opens on the first tab you can use, in this order: **Overview**, **Quotes**, **Flights**, **Scheduled flights & Tours**, **Email requests**, **Report library**. **Email requests** is skipped unless that tab is available for your account.
 
 ***
 
 ## Who can open each tab
 
+The hub shows each tab from the signed-in user's modules and permissions:
+
 | Tab | You can open it when |
 | --- | --- |
-| **Overview** | You can view quotes, or you can view all flights |
+| **Overview** | Quotes are on and you have **quotes.view**, or the Flights module is on and you have **bookings.view-all** |
 | **Quotes** | Quotes are on for the account and you have **quotes.view** |
-| **Flights** | The Flights (Bookings) module is on and you have **bookings.view-all** |
+| **Flights** | The Flights module is on and you have **bookings.view-all** |
 | **Scheduled flights & Tours** | You can view Scheduled Flights, or you can view Tour Packages |
-| **Email requests** | Email requests is on for the account and you have **quotes.create** |
+| **Email requests** | Email-to-quote is enabled for your account, and you have **quotes.create** |
 | **Report library** | At least one specialist report in the library is available to you |
 
-A tab you cannot open is hidden. Opening that tab by its address is refused.
+The **Email requests** tab only appears when email-to-quote is enabled for your account.
+
+The page lists the tabs you can open. Opening a tab by its address without access is refused.
 
 ***
 
@@ -133,6 +137,8 @@ This tab covers the **last 30 days**. You see a card for each product you can vi
 ***
 
 ## Email requests
+
+This tab only appears when email-to-quote is enabled for your account, and you have **quotes.create**.
 
 **Email requests** shows read-only figures for inbound quote requests. Use the period selector in the header (the same 7 / 30 / 90 day, 6 month, and 12 month options as Flights). The default is 30 days.
 

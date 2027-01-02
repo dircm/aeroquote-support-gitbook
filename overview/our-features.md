@@ -27,7 +27,7 @@ Review quoting, flights, and related reports in one hub.
 - **Overview and Quotes** — 30-day quote, acceptance, booking, and quote-email cards
 - **Flights** — Booking stats, on-time figures, routes, utilisation, and duration accuracy
 - **Scheduled flights & Tours** — Ticket and tour booking counts for the last 30 days
-- **Email requests** — Inbound request volumes, review times, and replies
+- **Email requests** — When email-to-quote is enabled for your account: inbound request volumes, review times, and replies
 - **Report library** — Links to specialist reports your role can already open
 
 See [Understanding Analytics](../guides/analytics/understanding-analytics.md).
