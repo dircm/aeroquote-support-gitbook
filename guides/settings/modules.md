@@ -53,7 +53,7 @@ Your Stripe subscription is updated automatically. The module cost will appear o
 4. Click **Unsubscribe** to remove the module from your subscription
 
 {% hint style="warning" %}
-Unsubscribing removes access to flights, flight tracking, and analytics features. Your existing flight data is preserved and will be accessible if you re-subscribe later.
+Unsubscribing removes access to flights, flight tracking, and the **Flights** tab on Analytics. Other Analytics tabs stay available when you can still open them. Your existing flight data is preserved and will be accessible if you re-subscribe later.
 {% endhint %}
 
 ---

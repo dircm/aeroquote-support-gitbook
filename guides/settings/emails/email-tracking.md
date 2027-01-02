@@ -89,6 +89,8 @@ On the home **Dashboard**, three cards summarise quote email engagement over the
 
 These cards refresh when you send, open, or click; a normal page refresh is enough to pick up new activity.
 
+The same quote-email cards also appear on **Analytics → Quotes**. See [Understanding Analytics](../../analytics/understanding-analytics.md).
+
 ***
 
 ## How it works (briefly)

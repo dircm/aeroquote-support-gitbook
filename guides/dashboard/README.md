@@ -10,7 +10,8 @@ The Dashboard is the first thing you see when you log into AeroQuote. It provide
 
 The Dashboard includes:
 
-- **Quick Stats** — Active requests, quotes, and bookings counts
+- **Quick Stats** — 30-day quote, booking, and quote-email cards
+- **View Analytics** — Opens the Analytics hub when you can use at least one of its tabs
 - **AI Co-Worker** — Ask questions, look up your data, and create quotes from chat
 - **Calendar View** — See scheduled quotes and bookings by date
 - **Fleet Timeline** — View aircraft availability and scheduling
@@ -19,20 +20,22 @@ The Dashboard includes:
 
 ## Quick Stats
 
-At the top of the Dashboard, metric cards summarise recent activity (typically the **last 30 days**, with a comparison to the prior period where shown). Depending on your permissions and modules, you may see:
+At the top of the Dashboard, up to six metric cards summarise the **last 30 days**. Each card shows the count, a sparkline, and a change against the previous 30 days when that comparison can be calculated.
 
-| Metric | What it shows |
-|--------|---------------|
-| **Quotes Created** | New quotes created in the period |
-| **Quote Acceptances** | Quotes accepted by customers |
-| **Flights Created** | New flights (when the Flights module is on) |
-| **Quote Emails Sent** | Customer quote emails sent |
-| **Email Opens** | Quote emails that recorded an inbox open |
-| **Link Clicks** | Quote emails where the customer opened the quote link |
+| Metric | What it shows | Who sees it |
+|--------|---------------|-------------|
+| **Quotes Created** | Quotes created in the last 30 days | **quotes.view** |
+| **Quote Acceptances** | Quote acceptances recorded in the last 30 days | **quotes.view** |
+| **Bookings Created** | Flights created in the last 30 days | Flights module on, and **bookings.view** |
+| **Quote Emails Sent** | Customer quote emails sent | **quotes.view** |
+| **Email Opens** | Quote emails that recorded an inbox open | **quotes.view** |
+| **Link Clicks** | Quote emails where the customer opened the quote link | **quotes.view** |
+
+**Quotes Created** opens the Quotes list. **Bookings Created** opens the Flights list.
 
 **Email Opens** and **Link Clicks** come from [Email Tracking](../settings/emails/email-tracking.md) on customer quote emails. Opens can under-report when the recipient’s email app blocks images.
 
-Click **View all** on cards that link through to jump to quotes or bookings.
+When you can open Analytics, **View Analytics** sits under the cards. See [Understanding Analytics](../analytics/understanding-analytics.md).
 
 ---
 
@@ -128,5 +131,6 @@ Toggle between **Calendar** and **Fleet Timeline** using the buttons above the m
 ## Next Steps
 
 - [AI Co-Worker Guide](ai-assistant.md) — Your assistant on every page
+- [Understanding Analytics](../analytics/understanding-analytics.md) — Quotes, flights, and reports
 - [Creating a Request](../requests/creating-a-request-operators.md) — Start a new quote request
 - [Quote Details](../quotes/README.md) — Understanding the quote workflow
